@@ -1,0 +1,67 @@
+# patentsearch 設定檔
+# 用法：複製為 config.yaml 後修改，或直接 `patentsearch init` 產生。
+
+storage:
+  db_path: data/patents.db          # SQLite 資料庫位置
+
+report:
+  output_dir: reports               # 報告輸出目錄
+  max_table_rows: 300               # 報告內專利明細表最多列數
+  recent_years: 3                   # 新興技術分析採用的「近 N 年」視窗
+
+# 定期檢索排程（patentsearch watch 使用）
+schedule:
+  every: daily                      # daily / weekly / hourly / 30m / 6h
+  at: "07:30"                       # daily / weekly 的執行時間
+  weekday: mon                      # weekly 時的星期（mon..sun）
+
+sources:
+  # 中華民國專利資訊檢索系統 GPSS（經濟部智慧財產局）
+  # 請先到 https://gpss.tipo.gov.tw 註冊會員並申請「開放API」取得 userCode。
+  gpss:
+    enabled: false
+    user_code: "YOUR_GPSS_USER_CODE"    # 也可用環境變數 GPSS_USER_CODE
+    databases: "TWA,TWB"            # TWA 公開、TWB 公告；亦可加 USA,USB,JPA,JPB,EPA,EPB,CNA,CNB,KRA,KRB...
+    query_field: "AX"               # 檢索欄位：AX 全文 / TI 名稱 / AB 摘要 / CL 申請專利範圍
+    max_results: 500                # 單次取回上限（GPSS API 每次最多 1000）
+    # extra_params:                 # 若 TIPO 規格調整，可在此補參數
+    #   patTY: "I"
+
+  # USPTO PatentsView Search API（美國專利）
+  # 請至 https://patentsview.org 申請免費 API key。
+  patentsview:
+    enabled: false
+    api_key: "YOUR_PATENTSVIEW_API_KEY" # 也可用環境變數 PATENTSVIEW_API_KEY
+    max_results: 500
+
+  # 本地 JSON 檔（示範 / 匯入其他系統匯出的資料用）
+  localjson:
+    enabled: false
+    path: examples/sample_patents.json
+
+# 檢索主題：每個主題有自己的關鍵字組合，各自獨立分析
+topics:
+  - name: 太陽能電池
+    keywords:
+      - 太陽能電池
+      - solar cell
+      - photovoltaic
+    # sources: [gpss]               # 不指定則使用所有 enabled 的來源
+
+  # - name: 固態電池
+  #   keywords: ["固態電池", "solid state battery"]
+
+# 檢索完成通知（可選）
+notify:
+  email:
+    enabled: false
+    smtp_host: smtp.gmail.com
+    smtp_port: 587
+    starttls: true
+    username: you@example.com
+    password: "app-password"
+    from_addr: you@example.com
+    to_addrs: [you@example.com]
+  webhook:                          # 例如 Slack/Teams incoming webhook
+    enabled: false
+    url: ""

@@ -1,0 +1,2817 @@
+[
+ {
+  "doc_id": "TW18100042",
+  "title": "太陽能電池可撓式製造方法",
+  "abstract": "本創作揭示一種可撓式之太陽能電池技術，藉由改良鈍化層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達22%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "永晴光電股份有限公司"
+  ],
+  "inventors": [
+   "陳雅婷",
+   "劉思涵"
+  ],
+  "ipc": [
+   "H01L 31/18",
+   "H02S 20/32"
+  ],
+  "app_date": "2018-05-05",
+  "pub_date": "2019-05-05",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "CN2018100038",
+  "title": "太陽能電池模組化製造方法",
+  "abstract": "本創作揭示一種模組化之太陽能電池技術，藉由改良串接製程，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達25%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "旭日能源股份有限公司",
+   "Hanbit Solar Co., Ltd."
+  ],
+  "inventors": [
+   "王建宏",
+   "張美玲",
+   "林志明"
+  ],
+  "ipc": [
+   "H01L 31/18",
+   "H02J 3/38"
+  ],
+  "app_date": "2018-07-16",
+  "pub_date": "2019-04-11",
+  "country": "CN",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "JP2018100039",
+  "title": "Silicon solar cell with flexible substrate",
+  "abstract": "A photovoltaic device comprising a flexible substrate is disclosed. The improved electrode structure increases power conversion efficiency up to 30% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Hanbit Solar Co., Ltd."
+  ],
+  "inventors": [
+   "James Park"
+  ],
+  "ipc": [
+   "H01L 31/042"
+  ],
+  "app_date": "2018-04-01",
+  "pub_date": "2020-03-20",
+  "country": "JP",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "TW18100125",
+  "title": "染料敏化太陽能電池多接面電極",
+  "abstract": "本創作揭示一種多接面之太陽能電池技術，藉由改良串接製程，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達29%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "永晴光電股份有限公司"
+  ],
+  "inventors": [
+   "林志明"
+  ],
+  "ipc": [
+   "H01G 9/20"
+  ],
+  "app_date": "2018-12-11",
+  "pub_date": "2019-02-17",
+  "country": "TW",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "TW18100195",
+  "title": "聚光型太陽能電池多接面裝置",
+  "abstract": "本創作揭示一種多接面之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達20%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "光宇綠能科技股份有限公司"
+  ],
+  "inventors": [
+   "林志明",
+   "陳雅婷",
+   "黃淑芬"
+  ],
+  "ipc": [
+   "H01L 31/054",
+   "H01L 31/0216"
+  ],
+  "app_date": "2018-02-06",
+  "pub_date": "2019-08-25",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "JP2018100077",
+  "title": "Silicon solar cell with thin-film stack",
+  "abstract": "A photovoltaic device comprising a thin-film stack is disclosed. The improved passivation increases power conversion efficiency up to 31% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "SunCore Materials Inc."
+  ],
+  "inventors": [
+   "Anna Kim"
+  ],
+  "ipc": [
+   "H01L 31/042"
+  ],
+  "app_date": "2018-05-08",
+  "pub_date": "2019-12-06",
+  "country": "JP",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2018100048",
+  "title": "Method for manufacturing solar cell nano-wire array",
+  "abstract": "A photovoltaic device comprising a nano-wire array is disclosed. The improved passivation increases power conversion efficiency up to 23% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Heliotech GmbH"
+  ],
+  "inventors": [
+   "David Chen",
+   "Michael Braun",
+   "James Park"
+  ],
+  "ipc": [
+   "H01L 31/18"
+  ],
+  "app_date": "2018-08-05",
+  "pub_date": "2019-09-11",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW18100213",
+  "title": "太陽能級多晶矽可撓式純化方法",
+  "abstract": "本創作揭示一種可撓式之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達28%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "光宇綠能科技股份有限公司"
+  ],
+  "inventors": [
+   "林志明"
+  ],
+  "ipc": [
+   "C01B 33/02"
+  ],
+  "app_date": "2018-11-13",
+  "pub_date": "2019-05-16",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2018100102",
+  "title": "Method for manufacturing solar cell self-cleaning surface",
+  "abstract": "A photovoltaic device comprising a self-cleaning surface is disclosed. The improved passivation increases power conversion efficiency up to 18% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "SunCore Materials Inc."
+  ],
+  "inventors": [
+   "Yuki Tanaka",
+   "James Park"
+  ],
+  "ipc": [
+   "H01L 31/18"
+  ],
+  "app_date": "2018-07-21",
+  "pub_date": "2019-05-12",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "CN2018100122",
+  "title": "太陽能模組薄膜化電力調節裝置",
+  "abstract": "本創作揭示一種薄膜化之太陽能電池技術，藉由改良鈍化層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達29%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "永晴光電股份有限公司",
+   "騰暉太陽能股份有限公司"
+  ],
+  "inventors": [
+   "王建宏",
+   "林志明"
+  ],
+  "ipc": [
+   "H02S 40/34",
+   "H01L 31/18"
+  ],
+  "app_date": "2018-05-13",
+  "pub_date": "2019-09-13",
+  "country": "CN",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW18100257",
+  "title": "染料敏化太陽能電池薄膜化電極",
+  "abstract": "本創作揭示一種薄膜化之太陽能電池技術，藉由改良封裝材料，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達21%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "晶陽半導體股份有限公司",
+   "旭日能源股份有限公司"
+  ],
+  "inventors": [
+   "鄭家豪",
+   "陳雅婷",
+   "黃淑芬"
+  ],
+  "ipc": [
+   "H01G 9/20"
+  ],
+  "app_date": "2018-11-07",
+  "pub_date": "2020-06-05",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "CN2018100174",
+  "title": "染料敏化太陽能電池薄膜化電極",
+  "abstract": "本創作揭示一種薄膜化之太陽能電池技術，藉由改良封裝材料，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達24%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "旭日能源股份有限公司"
+  ],
+  "inventors": [
+   "張美玲"
+  ],
+  "ipc": [
+   "H01G 9/20"
+  ],
+  "app_date": "2018-01-23",
+  "pub_date": "2019-04-02",
+  "country": "CN",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW18100286",
+  "title": "染料敏化太陽能電池可撓式電極",
+  "abstract": "本創作揭示一種可撓式之太陽能電池技術，藉由改良透明導電層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達20%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "永晴光電股份有限公司"
+  ],
+  "inventors": [
+   "陳雅婷",
+   "吳宗翰",
+   "鄭家豪"
+  ],
+  "ipc": [
+   "H01G 9/20",
+   "H02J 3/38"
+  ],
+  "app_date": "2018-01-06",
+  "pub_date": "2019-02-09",
+  "country": "TW",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "TW18100363",
+  "title": "太陽能級多晶矽背接觸純化方法",
+  "abstract": "本創作揭示一種背接觸之太陽能電池技術，藉由改良透明導電層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達24%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "旭日能源股份有限公司",
+   "永晴光電股份有限公司"
+  ],
+  "inventors": [
+   "張美玲",
+   "黃淑芬",
+   "劉思涵"
+  ],
+  "ipc": [
+   "C01B 33/02"
+  ],
+  "app_date": "2018-11-07",
+  "pub_date": "2020-11-15",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2019100179",
+  "title": "Solar panel mounting system with quantum dot layer",
+  "abstract": "A photovoltaic device comprising a quantum dot layer is disclosed. The improved passivation increases power conversion efficiency up to 30% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Heliotech GmbH"
+  ],
+  "inventors": [
+   "Anna Kim"
+  ],
+  "ipc": [
+   "H02S 20/32"
+  ],
+  "app_date": "2019-05-05",
+  "pub_date": "2020-07-20",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "KR2019100050",
+  "title": "Perovskite solar cell with textured surface",
+  "abstract": "A photovoltaic device comprising a textured surface is disclosed. The improved passivation increases power conversion efficiency up to 23% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "GreenVolt Energy Corp.",
+   "旭日能源股份有限公司"
+  ],
+  "inventors": [
+   "Emily Sato",
+   "Yuki Tanaka"
+  ],
+  "ipc": [
+   "H10K 30/50",
+   "H02S 40/34"
+  ],
+  "app_date": "2019-03-22",
+  "pub_date": "2020-11-15",
+  "country": "KR",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2019100209",
+  "title": "Anti-reflective coating passivation layer for solar cells",
+  "abstract": "A photovoltaic device comprising a passivation layer is disclosed. The improved passivation increases power conversion efficiency up to 23% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "GreenVolt Energy Corp."
+  ],
+  "inventors": [
+   "David Chen"
+  ],
+  "ipc": [
+   "H01L 31/0216",
+   "H01G 9/20"
+  ],
+  "app_date": "2019-08-23",
+  "pub_date": "2021-11-19",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "CN2019100180",
+  "title": "太陽能板奈米結構支架系統",
+  "abstract": "本創作揭示一種奈米結構之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達18%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "永晴光電股份有限公司"
+  ],
+  "inventors": [
+   "鄭家豪",
+   "吳宗翰"
+  ],
+  "ipc": [
+   "H02S 20/32"
+  ],
+  "app_date": "2019-04-08",
+  "pub_date": "2021-01-13",
+  "country": "CN",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2019100243",
+  "title": "Photovoltaic module nano-wire array power conditioning",
+  "abstract": "A photovoltaic device comprising a nano-wire array is disclosed. The improved electrode structure increases power conversion efficiency up to 29% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "GreenVolt Energy Corp."
+  ],
+  "inventors": [
+   "Yuki Tanaka",
+   "Emily Sato",
+   "David Chen"
+  ],
+  "ipc": [
+   "H02S 40/34"
+  ],
+  "app_date": "2019-02-11",
+  "pub_date": "2020-08-11",
+  "country": "US",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "CN2019100188",
+  "title": "矽晶太陽能電池低溫結構",
+  "abstract": "本創作揭示一種低溫之太陽能電池技術，藉由改良鈍化層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達31%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "旭日能源股份有限公司"
+  ],
+  "inventors": [
+   "李俊賢"
+  ],
+  "ipc": [
+   "H01L 31/042"
+  ],
+  "app_date": "2019-03-25",
+  "pub_date": "2020-08-01",
+  "country": "CN",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW19100433",
+  "title": "太陽能電池高效率製造方法",
+  "abstract": "本創作揭示一種高效率之太陽能電池技術，藉由改良鈍化層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達28%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "騰暉太陽能股份有限公司"
+  ],
+  "inventors": [
+   "鄭家豪",
+   "蔡承翰",
+   "吳宗翰"
+  ],
+  "ipc": [
+   "H01L 31/18",
+   "H01L 31/054"
+  ],
+  "app_date": "2019-03-05",
+  "pub_date": "2020-02-08",
+  "country": "TW",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "CN2019100249",
+  "title": "太陽能電池低溫製造方法",
+  "abstract": "本創作揭示一種低溫之太陽能電池技術，藉由改良串接製程，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達31%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "光宇綠能科技股份有限公司"
+  ],
+  "inventors": [
+   "王建宏"
+  ],
+  "ipc": [
+   "H01L 31/18",
+   "H01L 31/0216"
+  ],
+  "app_date": "2019-08-16",
+  "pub_date": "2020-10-01",
+  "country": "CN",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "KR2019100132",
+  "title": "Purification of solar-grade silicon thin-film stack",
+  "abstract": "A photovoltaic device comprising a thin-film stack is disclosed. The improved passivation increases power conversion efficiency up to 18% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Heliotech GmbH"
+  ],
+  "inventors": [
+   "James Park",
+   "Michael Braun",
+   "Yuki Tanaka"
+  ],
+  "ipc": [
+   "C01B 33/02"
+  ],
+  "app_date": "2019-04-01",
+  "pub_date": "2020-06-05",
+  "country": "KR",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2019100264",
+  "title": "Anti-reflective coating flexible substrate for solar cells",
+  "abstract": "A photovoltaic device comprising a flexible substrate is disclosed. The improved transparent conductive layer increases power conversion efficiency up to 24% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Nichiyo Denki K.K."
+  ],
+  "inventors": [
+   "David Chen",
+   "James Park"
+  ],
+  "ipc": [
+   "H01L 31/0216",
+   "H01G 9/20"
+  ],
+  "app_date": "2019-01-19",
+  "pub_date": "2020-01-17",
+  "country": "US",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "TW19100509",
+  "title": "聚光型太陽能電池多接面裝置",
+  "abstract": "本創作揭示一種多接面之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達26%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "騰暉太陽能股份有限公司"
+  ],
+  "inventors": [
+   "陳雅婷",
+   "鄭家豪"
+  ],
+  "ipc": [
+   "H01L 31/054",
+   "H01L 31/042"
+  ],
+  "app_date": "2019-07-08",
+  "pub_date": "2020-03-06",
+  "country": "TW",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "TW19100521",
+  "title": "太陽能發電高效率併網控制系統",
+  "abstract": "本創作揭示一種高效率之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達30%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "旭日能源股份有限公司"
+  ],
+  "inventors": [
+   "劉思涵",
+   "蔡承翰"
+  ],
+  "ipc": [
+   "H02J 3/38"
+  ],
+  "app_date": "2019-03-28",
+  "pub_date": "2021-04-11",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW19100580",
+  "title": "太陽能板高效率支架系統",
+  "abstract": "本創作揭示一種高效率之太陽能電池技術，藉由改良串接製程，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達26%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "騰暉太陽能股份有限公司",
+   "Heliotech GmbH"
+  ],
+  "inventors": [
+   "蔡承翰",
+   "黃淑芬",
+   "王建宏"
+  ],
+  "ipc": [
+   "H02S 20/32",
+   "H01L 31/0216"
+  ],
+  "app_date": "2019-01-16",
+  "pub_date": "2021-03-14",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2019100305",
+  "title": "Anti-reflective coating passivation layer for solar cells",
+  "abstract": "A photovoltaic device comprising a passivation layer is disclosed. The improved transparent conductive layer increases power conversion efficiency up to 22% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "SunCore Materials Inc.",
+   "Nichiyo Denki K.K."
+  ],
+  "inventors": [
+   "Anna Kim"
+  ],
+  "ipc": [
+   "H01L 31/0216"
+  ],
+  "app_date": "2019-12-01",
+  "pub_date": "2020-12-15",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "KR2019100187",
+  "title": "Solar panel mounting system with self-cleaning surface",
+  "abstract": "A photovoltaic device comprising a self-cleaning surface is disclosed. The improved encapsulation increases power conversion efficiency up to 27% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Hanbit Solar Co., Ltd."
+  ],
+  "inventors": [
+   "Anna Kim"
+  ],
+  "ipc": [
+   "H02S 20/32"
+  ],
+  "app_date": "2019-01-18",
+  "pub_date": "2020-08-15",
+  "country": "KR",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2020100341",
+  "title": "Dye-sensitized solar cell self-cleaning surface electrode",
+  "abstract": "A photovoltaic device comprising a self-cleaning surface is disclosed. The improved encapsulation increases power conversion efficiency up to 19% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "SunCore Materials Inc.",
+   "Heliotech GmbH"
+  ],
+  "inventors": [
+   "Yuki Tanaka"
+  ],
+  "ipc": [
+   "H01G 9/20",
+   "H01L 31/18"
+  ],
+  "app_date": "2020-07-14",
+  "pub_date": "2021-09-17",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW20100653",
+  "title": "矽晶太陽能電池高效率結構",
+  "abstract": "本創作揭示一種高效率之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達27%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "晶陽半導體股份有限公司"
+  ],
+  "inventors": [
+   "張美玲",
+   "林志明"
+  ],
+  "ipc": [
+   "H01L 31/042",
+   "H02S 20/32"
+  ],
+  "app_date": "2020-04-17",
+  "pub_date": "2021-04-18",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW20100672",
+  "title": "太陽能電池抗反射背接觸鍍膜",
+  "abstract": "本創作揭示一種背接觸之太陽能電池技術，藉由改良串接製程，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達26%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "晶陽半導體股份有限公司"
+  ],
+  "inventors": [
+   "王建宏"
+  ],
+  "ipc": [
+   "H01L 31/0216"
+  ],
+  "app_date": "2020-07-24",
+  "pub_date": "2021-11-15",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2020100405",
+  "title": "Purification of solar-grade silicon passivation layer",
+  "abstract": "A photovoltaic device comprising a passivation layer is disclosed. The improved encapsulation increases power conversion efficiency up to 21% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "SunCore Materials Inc."
+  ],
+  "inventors": [
+   "James Park",
+   "Michael Braun",
+   "Anna Kim"
+  ],
+  "ipc": [
+   "C01B 33/02"
+  ],
+  "app_date": "2020-04-03",
+  "pub_date": "2022-12-04",
+  "country": "US",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "CN2020100278",
+  "title": "太陽能電池奈米結構製造方法",
+  "abstract": "本創作揭示一種奈米結構之太陽能電池技術，藉由改良透明導電層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達21%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "騰暉太陽能股份有限公司"
+  ],
+  "inventors": [
+   "蔡承翰",
+   "李俊賢"
+  ],
+  "ipc": [
+   "H01L 31/18"
+  ],
+  "app_date": "2020-04-25",
+  "pub_date": "2021-02-19",
+  "country": "CN",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "US2020100461",
+  "title": "Photovoltaic module passivation layer power conditioning",
+  "abstract": "A photovoltaic device comprising a passivation layer is disclosed. The improved encapsulation increases power conversion efficiency up to 19% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Hanbit Solar Co., Ltd."
+  ],
+  "inventors": [
+   "James Park",
+   "David Chen",
+   "Anna Kim"
+  ],
+  "ipc": [
+   "H02S 40/34",
+   "H02S 20/32"
+  ],
+  "app_date": "2020-07-02",
+  "pub_date": "2021-09-13",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW20100762",
+  "title": "太陽能級多晶矽奈米結構純化方法",
+  "abstract": "本創作揭示一種奈米結構之太陽能電池技術，藉由改良封裝材料，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達20%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "旭日能源股份有限公司"
+  ],
+  "inventors": [
+   "陳雅婷"
+  ],
+  "ipc": [
+   "C01B 33/02"
+  ],
+  "app_date": "2020-03-28",
+  "pub_date": "2021-09-12",
+  "country": "TW",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "TW20100770",
+  "title": "太陽能級多晶矽背接觸純化方法",
+  "abstract": "本創作揭示一種背接觸之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達27%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "永晴光電股份有限公司",
+   "SunCore Materials Inc."
+  ],
+  "inventors": [
+   "王建宏",
+   "林志明",
+   "鄭家豪"
+  ],
+  "ipc": [
+   "C01B 33/02",
+   "H01L 31/18"
+  ],
+  "app_date": "2020-08-04",
+  "pub_date": "2021-09-26",
+  "country": "TW",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "CN2020100320",
+  "title": "矽晶太陽能電池薄膜化結構",
+  "abstract": "本創作揭示一種薄膜化之太陽能電池技術，藉由改良串接製程，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達23%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "光宇綠能科技股份有限公司"
+  ],
+  "inventors": [
+   "黃淑芬",
+   "李俊賢",
+   "吳宗翰"
+  ],
+  "ipc": [
+   "H01L 31/042"
+  ],
+  "app_date": "2020-06-25",
+  "pub_date": "2021-06-04",
+  "country": "CN",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "TW20100783",
+  "title": "染料敏化太陽能電池可撓式電極",
+  "abstract": "本創作揭示一種可撓式之太陽能電池技術，藉由改良串接製程，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達23%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "晶陽半導體股份有限公司",
+   "騰暉太陽能股份有限公司"
+  ],
+  "inventors": [
+   "李俊賢",
+   "王建宏",
+   "陳雅婷"
+  ],
+  "ipc": [
+   "H01G 9/20",
+   "H10K 30/50"
+  ],
+  "app_date": "2020-10-17",
+  "pub_date": "2022-03-22",
+  "country": "TW",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "US2020100484",
+  "title": "Method for manufacturing solar cell thin-film stack",
+  "abstract": "A photovoltaic device comprising a thin-film stack is disclosed. The improved passivation increases power conversion efficiency up to 22% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Hanbit Solar Co., Ltd."
+  ],
+  "inventors": [
+   "Emily Sato",
+   "Yuki Tanaka",
+   "Anna Kim"
+  ],
+  "ipc": [
+   "H01L 31/18"
+  ],
+  "app_date": "2020-04-13",
+  "pub_date": "2021-09-28",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "JP2020100152",
+  "title": "Solar panel mounting system with passivation layer",
+  "abstract": "A photovoltaic device comprising a passivation layer is disclosed. The improved transparent conductive layer increases power conversion efficiency up to 27% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "SunCore Materials Inc."
+  ],
+  "inventors": [
+   "James Park",
+   "Emily Sato",
+   "Michael Braun"
+  ],
+  "ipc": [
+   "H02S 20/32"
+  ],
+  "app_date": "2020-10-20",
+  "pub_date": "2021-03-17",
+  "country": "JP",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "TW20100853",
+  "title": "聚光型太陽能電池奈米結構裝置",
+  "abstract": "本創作揭示一種奈米結構之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達22%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "旭日能源股份有限公司"
+  ],
+  "inventors": [
+   "吳宗翰",
+   "蔡承翰"
+  ],
+  "ipc": [
+   "H01L 31/054"
+  ],
+  "app_date": "2020-03-19",
+  "pub_date": "2021-11-09",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW20100874",
+  "title": "太陽能電池模組化製造方法",
+  "abstract": "本創作揭示一種模組化之太陽能電池技術，藉由改良鈍化層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達29%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "永晴光電股份有限公司"
+  ],
+  "inventors": [
+   "鄭家豪",
+   "黃淑芬"
+  ],
+  "ipc": [
+   "H01L 31/18"
+  ],
+  "app_date": "2020-03-20",
+  "pub_date": "2021-10-05",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "CN2020100356",
+  "title": "太陽能模組奈米結構電力調節裝置",
+  "abstract": "本創作揭示一種奈米結構之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達19%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "光宇綠能科技股份有限公司",
+   "永晴光電股份有限公司"
+  ],
+  "inventors": [
+   "林志明"
+  ],
+  "ipc": [
+   "H02S 40/34"
+  ],
+  "app_date": "2020-03-21",
+  "pub_date": "2021-05-22",
+  "country": "CN",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "US2020100578",
+  "title": "Photovoltaic module self-cleaning surface power conditioning",
+  "abstract": "A photovoltaic device comprising a self-cleaning surface is disclosed. The improved electrode structure increases power conversion efficiency up to 26% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "GreenVolt Energy Corp."
+  ],
+  "inventors": [
+   "James Park",
+   "Emily Sato",
+   "Yuki Tanaka"
+  ],
+  "ipc": [
+   "H02S 40/34",
+   "H10K 30/50"
+  ],
+  "app_date": "2020-10-06",
+  "pub_date": "2021-11-07",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "JP2021100181",
+  "title": "Perovskite solar cell with self-cleaning surface",
+  "abstract": "A photovoltaic device comprising a self-cleaning surface is disclosed. The improved interconnection process increases power conversion efficiency up to 18% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "SunCore Materials Inc."
+  ],
+  "inventors": [
+   "David Chen",
+   "Yuki Tanaka",
+   "James Park"
+  ],
+  "ipc": [
+   "H10K 30/50"
+  ],
+  "app_date": "2021-05-24",
+  "pub_date": "2023-06-24",
+  "country": "JP",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "KR2021100256",
+  "title": "Photovoltaic module tandem junction power conditioning",
+  "abstract": "A photovoltaic device comprising a tandem junction is disclosed. The improved electrode structure increases power conversion efficiency up to 19% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "SunCore Materials Inc."
+  ],
+  "inventors": [
+   "David Chen",
+   "Michael Braun"
+  ],
+  "ipc": [
+   "H02S 40/34",
+   "H01L 31/042"
+  ],
+  "app_date": "2021-06-16",
+  "pub_date": "2023-01-01",
+  "country": "KR",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2021100581",
+  "title": "Grid-tied photovoltaic flexible substrate control system",
+  "abstract": "A photovoltaic device comprising a flexible substrate is disclosed. The improved electrode structure increases power conversion efficiency up to 31% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Hanbit Solar Co., Ltd."
+  ],
+  "inventors": [
+   "David Chen",
+   "Anna Kim",
+   "Michael Braun"
+  ],
+  "ipc": [
+   "H02J 3/38"
+  ],
+  "app_date": "2021-12-13",
+  "pub_date": "2022-11-23",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW21100922",
+  "title": "太陽能模組自清潔電力調節裝置",
+  "abstract": "本創作揭示一種自清潔之太陽能電池技術，藉由改良鈍化層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達22%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "騰暉太陽能股份有限公司"
+  ],
+  "inventors": [
+   "王建宏",
+   "黃淑芬",
+   "李俊賢"
+  ],
+  "ipc": [
+   "H02S 40/34",
+   "H02J 3/38"
+  ],
+  "app_date": "2021-11-03",
+  "pub_date": "2022-02-13",
+  "country": "TW",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "JP2021100195",
+  "title": "Method for manufacturing solar cell self-cleaning surface",
+  "abstract": "A photovoltaic device comprising a self-cleaning surface is disclosed. The improved encapsulation increases power conversion efficiency up to 29% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Hanbit Solar Co., Ltd.",
+   "晶陽半導體股份有限公司"
+  ],
+  "inventors": [
+   "David Chen",
+   "Emily Sato"
+  ],
+  "ipc": [
+   "H01L 31/18"
+  ],
+  "app_date": "2021-11-21",
+  "pub_date": "2023-11-18",
+  "country": "JP",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2021100617",
+  "title": "Dye-sensitized solar cell self-cleaning surface electrode",
+  "abstract": "A photovoltaic device comprising a self-cleaning surface is disclosed. The improved passivation increases power conversion efficiency up to 25% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Heliotech GmbH"
+  ],
+  "inventors": [
+   "Yuki Tanaka"
+  ],
+  "ipc": [
+   "H01G 9/20"
+  ],
+  "app_date": "2021-11-02",
+  "pub_date": "2023-01-06",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW21100940",
+  "title": "太陽能板低溫支架系統",
+  "abstract": "本創作揭示一種低溫之太陽能電池技術，藉由改良鈍化層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達24%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "騰暉太陽能股份有限公司"
+  ],
+  "inventors": [
+   "吳宗翰"
+  ],
+  "ipc": [
+   "H02S 20/32",
+   "H02J 3/38"
+  ],
+  "app_date": "2021-08-10",
+  "pub_date": "2022-05-13",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "CN2021100389",
+  "title": "聚光型太陽能電池低溫裝置",
+  "abstract": "本創作揭示一種低溫之太陽能電池技術，藉由改良封裝材料，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達27%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "旭日能源股份有限公司"
+  ],
+  "inventors": [
+   "蔡承翰",
+   "劉思涵"
+  ],
+  "ipc": [
+   "H01L 31/054",
+   "C01B 33/02"
+  ],
+  "app_date": "2021-07-21",
+  "pub_date": "2023-05-28",
+  "country": "CN",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "TW21100943",
+  "title": "太陽能電池背接觸製造方法",
+  "abstract": "本創作揭示一種背接觸之太陽能電池技術，藉由改良封裝材料，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達24%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "永晴光電股份有限公司"
+  ],
+  "inventors": [
+   "張美玲"
+  ],
+  "ipc": [
+   "H01L 31/18",
+   "H02J 3/38"
+  ],
+  "app_date": "2021-11-14",
+  "pub_date": "2022-01-16",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW21101032",
+  "title": "聚光型太陽能電池背接觸裝置",
+  "abstract": "本創作揭示一種背接觸之太陽能電池技術，藉由改良透明導電層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達22%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "騰暉太陽能股份有限公司",
+   "Heliotech GmbH"
+  ],
+  "inventors": [
+   "林志明",
+   "李俊賢",
+   "黃淑芬"
+  ],
+  "ipc": [
+   "H01L 31/054",
+   "H01G 9/20"
+  ],
+  "app_date": "2021-05-27",
+  "pub_date": "2022-05-28",
+  "country": "TW",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "CN2021100446",
+  "title": "太陽能級多晶矽高效率純化方法",
+  "abstract": "本創作揭示一種高效率之太陽能電池技術，藉由改良封裝材料，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達29%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "永晴光電股份有限公司"
+  ],
+  "inventors": [
+   "蔡承翰",
+   "張美玲",
+   "劉思涵"
+  ],
+  "ipc": [
+   "C01B 33/02",
+   "H02S 40/34"
+  ],
+  "app_date": "2021-12-25",
+  "pub_date": "2023-07-01",
+  "country": "CN",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "JP2021100223",
+  "title": "Grid-tied photovoltaic nano-wire array control system",
+  "abstract": "A photovoltaic device comprising a nano-wire array is disclosed. The improved transparent conductive layer increases power conversion efficiency up to 18% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "SunCore Materials Inc."
+  ],
+  "inventors": [
+   "Anna Kim"
+  ],
+  "ipc": [
+   "H02J 3/38"
+  ],
+  "app_date": "2021-01-19",
+  "pub_date": "2022-02-03",
+  "country": "JP",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "TW21101083",
+  "title": "太陽能發電多接面併網控制系統",
+  "abstract": "本創作揭示一種多接面之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達18%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "永晴光電股份有限公司"
+  ],
+  "inventors": [
+   "劉思涵",
+   "李俊賢",
+   "陳雅婷"
+  ],
+  "ipc": [
+   "H02J 3/38"
+  ],
+  "app_date": "2021-11-22",
+  "pub_date": "2022-08-08",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW21101149",
+  "title": "聚光型太陽能電池低溫裝置",
+  "abstract": "本創作揭示一種低溫之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達23%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "旭日能源股份有限公司"
+  ],
+  "inventors": [
+   "蔡承翰",
+   "陳雅婷"
+  ],
+  "ipc": [
+   "H01L 31/054"
+  ],
+  "app_date": "2021-05-07",
+  "pub_date": "2022-06-27",
+  "country": "TW",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "US2021100640",
+  "title": "Anti-reflective coating self-cleaning surface for solar cells",
+  "abstract": "A photovoltaic device comprising a self-cleaning surface is disclosed. The improved passivation increases power conversion efficiency up to 24% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "SunCore Materials Inc."
+  ],
+  "inventors": [
+   "David Chen",
+   "James Park"
+  ],
+  "ipc": [
+   "H01L 31/0216",
+   "H01L 31/18"
+  ],
+  "app_date": "2021-09-20",
+  "pub_date": "2022-11-18",
+  "country": "US",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "US2021100663",
+  "title": "Method for manufacturing solar cell bifacial design",
+  "abstract": "A photovoltaic device comprising a bifacial design is disclosed. The improved interconnection process increases power conversion efficiency up to 23% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "GreenVolt Energy Corp."
+  ],
+  "inventors": [
+   "Emily Sato",
+   "David Chen",
+   "James Park"
+  ],
+  "ipc": [
+   "H01L 31/18",
+   "H10K 30/50"
+  ],
+  "app_date": "2021-06-02",
+  "pub_date": "2023-07-28",
+  "country": "US",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "CN2021100468",
+  "title": "太陽能模組高效率電力調節裝置",
+  "abstract": "本創作揭示一種高效率之太陽能電池技術，藉由改良鈍化層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達24%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "光宇綠能科技股份有限公司"
+  ],
+  "inventors": [
+   "吳宗翰"
+  ],
+  "ipc": [
+   "H02S 40/34"
+  ],
+  "app_date": "2021-01-22",
+  "pub_date": "2023-01-08",
+  "country": "CN",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2022100727",
+  "title": "Method for manufacturing solar cell quantum dot layer",
+  "abstract": "A photovoltaic device comprising a quantum dot layer is disclosed. The improved electrode structure increases power conversion efficiency up to 29% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "SunCore Materials Inc.",
+   "騰暉太陽能股份有限公司"
+  ],
+  "inventors": [
+   "Anna Kim"
+  ],
+  "ipc": [
+   "H01L 31/18"
+  ],
+  "app_date": "2022-05-26",
+  "pub_date": "2023-02-14",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "JP2022100309",
+  "title": "Concentrator photovoltaic self-cleaning surface",
+  "abstract": "A photovoltaic device comprising a self-cleaning surface is disclosed. The improved passivation increases power conversion efficiency up to 28% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Nichiyo Denki K.K."
+  ],
+  "inventors": [
+   "Yuki Tanaka",
+   "James Park",
+   "Anna Kim"
+  ],
+  "ipc": [
+   "H01L 31/054",
+   "H02S 40/34"
+  ],
+  "app_date": "2022-07-06",
+  "pub_date": "2023-06-06",
+  "country": "JP",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "KR2022100299",
+  "title": "Perovskite solar cell with flexible substrate",
+  "abstract": "A photovoltaic device comprising a flexible substrate is disclosed. The improved passivation increases power conversion efficiency up to 31% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "GreenVolt Energy Corp."
+  ],
+  "inventors": [
+   "Yuki Tanaka"
+  ],
+  "ipc": [
+   "H10K 30/50",
+   "H02S 40/34"
+  ],
+  "app_date": "2022-08-09",
+  "pub_date": "2024-06-01",
+  "country": "KR",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW22101235",
+  "title": "鈣鈦礦太陽能電池低溫及其製法",
+  "abstract": "本創作揭示一種低溫之太陽能電池技術，藉由改良串接製程，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達22%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "晶陽半導體股份有限公司",
+   "SunCore Materials Inc."
+  ],
+  "inventors": [
+   "張美玲",
+   "李俊賢",
+   "吳宗翰"
+  ],
+  "ipc": [
+   "H10K 30/50"
+  ],
+  "app_date": "2022-01-22",
+  "pub_date": "2023-08-02",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "JP2022100319",
+  "title": "Perovskite solar cell with nano-wire array",
+  "abstract": "A photovoltaic device comprising a nano-wire array is disclosed. The improved encapsulation increases power conversion efficiency up to 29% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Heliotech GmbH",
+   "永晴光電股份有限公司"
+  ],
+  "inventors": [
+   "Yuki Tanaka",
+   "Anna Kim"
+  ],
+  "ipc": [
+   "H10K 30/50",
+   "H01L 31/042"
+  ],
+  "app_date": "2022-08-24",
+  "pub_date": "2024-06-14",
+  "country": "JP",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW22101300",
+  "title": "聚光型太陽能電池薄膜化裝置",
+  "abstract": "本創作揭示一種薄膜化之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達29%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "旭日能源股份有限公司"
+  ],
+  "inventors": [
+   "黃淑芬",
+   "張美玲"
+  ],
+  "ipc": [
+   "H01L 31/054"
+  ],
+  "app_date": "2022-03-27",
+  "pub_date": "2023-01-25",
+  "country": "TW",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "KR2022100362",
+  "title": "Anti-reflective coating thin-film stack for solar cells",
+  "abstract": "A photovoltaic device comprising a thin-film stack is disclosed. The improved interconnection process increases power conversion efficiency up to 24% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Hanbit Solar Co., Ltd."
+  ],
+  "inventors": [
+   "David Chen"
+  ],
+  "ipc": [
+   "H01L 31/0216"
+  ],
+  "app_date": "2022-11-17",
+  "pub_date": "2023-08-18",
+  "country": "KR",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW22101315",
+  "title": "矽晶太陽能電池雙面受光結構",
+  "abstract": "本創作揭示一種雙面受光之太陽能電池技術，藉由改良鈍化層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達28%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "騰暉太陽能股份有限公司"
+  ],
+  "inventors": [
+   "鄭家豪",
+   "吳宗翰"
+  ],
+  "ipc": [
+   "H01L 31/042",
+   "H01G 9/20"
+  ],
+  "app_date": "2022-07-15",
+  "pub_date": "2023-07-17",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW22101331",
+  "title": "太陽能電池抗反射可撓式鍍膜",
+  "abstract": "本創作揭示一種可撓式之太陽能電池技術，藉由改良鈍化層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達22%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "晶陽半導體股份有限公司",
+   "Hanbit Solar Co., Ltd."
+  ],
+  "inventors": [
+   "張美玲",
+   "蔡承翰",
+   "王建宏"
+  ],
+  "ipc": [
+   "H01L 31/0216",
+   "H01L 31/18"
+  ],
+  "app_date": "2022-11-13",
+  "pub_date": "2023-07-15",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2022100777",
+  "title": "Solar panel mounting system with passivation layer",
+  "abstract": "A photovoltaic device comprising a passivation layer is disclosed. The improved electrode structure increases power conversion efficiency up to 18% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Hanbit Solar Co., Ltd."
+  ],
+  "inventors": [
+   "David Chen",
+   "Yuki Tanaka",
+   "Emily Sato"
+  ],
+  "ipc": [
+   "H02S 20/32",
+   "H01L 31/0216"
+  ],
+  "app_date": "2022-01-15",
+  "pub_date": "2023-08-11",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "CN2022100537",
+  "title": "太陽能電池抗反射模組化鍍膜",
+  "abstract": "本創作揭示一種模組化之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達27%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "旭日能源股份有限公司"
+  ],
+  "inventors": [
+   "黃淑芬"
+  ],
+  "ipc": [
+   "H01L 31/0216"
+  ],
+  "app_date": "2022-03-18",
+  "pub_date": "2023-01-18",
+  "country": "CN",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2022100803",
+  "title": "Method for manufacturing solar cell quantum dot layer",
+  "abstract": "A photovoltaic device comprising a quantum dot layer is disclosed. The improved interconnection process increases power conversion efficiency up to 24% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Hanbit Solar Co., Ltd."
+  ],
+  "inventors": [
+   "Yuki Tanaka",
+   "Michael Braun"
+  ],
+  "ipc": [
+   "H01L 31/18"
+  ],
+  "app_date": "2022-04-24",
+  "pub_date": "2023-08-01",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW22101403",
+  "title": "聚光型太陽能電池背接觸裝置",
+  "abstract": "本創作揭示一種背接觸之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達27%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "旭日能源股份有限公司"
+  ],
+  "inventors": [
+   "吳宗翰",
+   "林志明"
+  ],
+  "ipc": [
+   "H01L 31/054",
+   "H10K 30/50"
+  ],
+  "app_date": "2022-04-18",
+  "pub_date": "2023-10-19",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "CN2022100603",
+  "title": "太陽能板背接觸支架系統",
+  "abstract": "本創作揭示一種背接觸之太陽能電池技術，藉由改良透明導電層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達29%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "晶陽半導體股份有限公司"
+  ],
+  "inventors": [
+   "鄭家豪"
+  ],
+  "ipc": [
+   "H02S 20/32",
+   "H01L 31/054"
+  ],
+  "app_date": "2022-03-24",
+  "pub_date": "2024-07-17",
+  "country": "CN",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "TW22101428",
+  "title": "染料敏化太陽能電池低溫電極",
+  "abstract": "本創作揭示一種低溫之太陽能電池技術，藉由改良鈍化層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達26%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "永晴光電股份有限公司",
+   "晶陽半導體股份有限公司"
+  ],
+  "inventors": [
+   "陳雅婷",
+   "張美玲",
+   "李俊賢"
+  ],
+  "ipc": [
+   "H01G 9/20"
+  ],
+  "app_date": "2022-07-18",
+  "pub_date": "2023-03-06",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "JP2022100397",
+  "title": "Anti-reflective coating textured surface for solar cells",
+  "abstract": "A photovoltaic device comprising a textured surface is disclosed. The improved electrode structure increases power conversion efficiency up to 24% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Nichiyo Denki K.K."
+  ],
+  "inventors": [
+   "Yuki Tanaka",
+   "Anna Kim",
+   "James Park"
+  ],
+  "ipc": [
+   "H01L 31/0216"
+  ],
+  "app_date": "2022-04-20",
+  "pub_date": "2023-01-03",
+  "country": "JP",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "JP2022100402",
+  "title": "Concentrator photovoltaic flexible substrate",
+  "abstract": "A photovoltaic device comprising a flexible substrate is disclosed. The improved passivation increases power conversion efficiency up to 27% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Nichiyo Denki K.K.",
+   "旭日能源股份有限公司"
+  ],
+  "inventors": [
+   "Anna Kim",
+   "Michael Braun",
+   "James Park"
+  ],
+  "ipc": [
+   "H01L 31/054",
+   "H02S 40/34"
+  ],
+  "app_date": "2022-07-03",
+  "pub_date": "2024-05-10",
+  "country": "JP",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "KR2023100383",
+  "title": "Method for manufacturing solar cell flexible substrate",
+  "abstract": "A photovoltaic device comprising a flexible substrate is disclosed. The improved electrode structure increases power conversion efficiency up to 18% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Hanbit Solar Co., Ltd."
+  ],
+  "inventors": [
+   "Michael Braun",
+   "Yuki Tanaka"
+  ],
+  "ipc": [
+   "H01L 31/18",
+   "H01L 31/042"
+  ],
+  "app_date": "2023-05-24",
+  "pub_date": "2024-05-09",
+  "country": "KR",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "KR2023100446",
+  "title": "Perovskite solar cell with heterojunction",
+  "abstract": "A photovoltaic device comprising a heterojunction is disclosed. The improved transparent conductive layer increases power conversion efficiency up to 21% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Hanbit Solar Co., Ltd."
+  ],
+  "inventors": [
+   "David Chen"
+  ],
+  "ipc": [
+   "H10K 30/50",
+   "H01L 31/0216"
+  ],
+  "app_date": "2023-05-02",
+  "pub_date": "2024-02-08",
+  "country": "KR",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "TW23101450",
+  "title": "太陽能板奈米結構支架系統",
+  "abstract": "本創作揭示一種奈米結構之太陽能電池技術，藉由改良串接製程，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達29%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "永晴光電股份有限公司"
+  ],
+  "inventors": [
+   "鄭家豪",
+   "王建宏",
+   "林志明"
+  ],
+  "ipc": [
+   "H02S 20/32",
+   "H02S 40/34"
+  ],
+  "app_date": "2023-05-25",
+  "pub_date": "2024-10-04",
+  "country": "TW",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "US2023100854",
+  "title": "Silicon solar cell with textured surface",
+  "abstract": "A photovoltaic device comprising a textured surface is disclosed. The improved electrode structure increases power conversion efficiency up to 27% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Heliotech GmbH"
+  ],
+  "inventors": [
+   "Anna Kim",
+   "Emily Sato",
+   "David Chen"
+  ],
+  "ipc": [
+   "H01L 31/042"
+  ],
+  "app_date": "2023-12-14",
+  "pub_date": "2024-01-24",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "KR2023100464",
+  "title": "Purification of solar-grade silicon nano-wire array",
+  "abstract": "A photovoltaic device comprising a nano-wire array is disclosed. The improved transparent conductive layer increases power conversion efficiency up to 23% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "SunCore Materials Inc."
+  ],
+  "inventors": [
+   "David Chen",
+   "Michael Braun"
+  ],
+  "ipc": [
+   "C01B 33/02",
+   "H01L 31/042"
+  ],
+  "app_date": "2023-06-15",
+  "pub_date": "2024-09-18",
+  "country": "KR",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "TW23101535",
+  "title": "太陽能板自清潔支架系統",
+  "abstract": "本創作揭示一種自清潔之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達18%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "騰暉太陽能股份有限公司"
+  ],
+  "inventors": [
+   "陳雅婷"
+  ],
+  "ipc": [
+   "H02S 20/32",
+   "H02J 3/38"
+  ],
+  "app_date": "2023-02-01",
+  "pub_date": "2024-06-10",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW23101628",
+  "title": "太陽能模組雙面受光電力調節裝置",
+  "abstract": "本創作揭示一種雙面受光之太陽能電池技術，藉由改良封裝材料，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達31%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "永晴光電股份有限公司"
+  ],
+  "inventors": [
+   "鄭家豪"
+  ],
+  "ipc": [
+   "H02S 40/34",
+   "C01B 33/02"
+  ],
+  "app_date": "2023-08-25",
+  "pub_date": "2025-01-04",
+  "country": "TW",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "CN2023100645",
+  "title": "太陽能模組可撓式電力調節裝置",
+  "abstract": "本創作揭示一種可撓式之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達26%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "光宇綠能科技股份有限公司"
+  ],
+  "inventors": [
+   "林志明",
+   "陳雅婷"
+  ],
+  "ipc": [
+   "H02S 40/34",
+   "H01L 31/042"
+  ],
+  "app_date": "2023-05-12",
+  "pub_date": "2024-01-21",
+  "country": "CN",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2023100905",
+  "title": "Perovskite solar cell with textured surface",
+  "abstract": "A photovoltaic device comprising a textured surface is disclosed. The improved passivation increases power conversion efficiency up to 19% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Heliotech GmbH",
+   "永晴光電股份有限公司"
+  ],
+  "inventors": [
+   "Michael Braun",
+   "James Park"
+  ],
+  "ipc": [
+   "H10K 30/50",
+   "H01L 31/042"
+  ],
+  "app_date": "2023-11-19",
+  "pub_date": "2024-12-03",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "CN2023100697",
+  "title": "矽晶太陽能電池奈米結構結構",
+  "abstract": "本創作揭示一種奈米結構之太陽能電池技術，藉由改良透明導電層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達27%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "永晴光電股份有限公司"
+  ],
+  "inventors": [
+   "鄭家豪"
+  ],
+  "ipc": [
+   "H01L 31/042",
+   "H01L 31/0216"
+  ],
+  "app_date": "2023-12-24",
+  "pub_date": "2025-09-03",
+  "country": "CN",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "TW23101634",
+  "title": "太陽能發電可撓式併網控制系統",
+  "abstract": "本創作揭示一種可撓式之太陽能電池技術，藉由改良透明導電層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達18%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "永晴光電股份有限公司",
+   "Nichiyo Denki K.K."
+  ],
+  "inventors": [
+   "蔡承翰"
+  ],
+  "ipc": [
+   "H02J 3/38",
+   "H01L 31/042"
+  ],
+  "app_date": "2023-05-27",
+  "pub_date": "2024-01-16",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "JP2023100431",
+  "title": "Anti-reflective coating tandem junction for solar cells",
+  "abstract": "A photovoltaic device comprising a tandem junction is disclosed. The improved encapsulation increases power conversion efficiency up to 22% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "GreenVolt Energy Corp."
+  ],
+  "inventors": [
+   "Anna Kim",
+   "James Park"
+  ],
+  "ipc": [
+   "H01L 31/0216",
+   "H01L 31/054"
+  ],
+  "app_date": "2023-02-19",
+  "pub_date": "2024-02-06",
+  "country": "JP",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "US2023100924",
+  "title": "Method for manufacturing solar cell passivation layer",
+  "abstract": "A photovoltaic device comprising a passivation layer is disclosed. The improved encapsulation increases power conversion efficiency up to 30% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "SunCore Materials Inc."
+  ],
+  "inventors": [
+   "David Chen"
+  ],
+  "ipc": [
+   "H01L 31/18",
+   "H01G 9/20"
+  ],
+  "app_date": "2023-11-28",
+  "pub_date": "2025-04-23",
+  "country": "US",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "US2023100928",
+  "title": "Anti-reflective coating heterojunction for solar cells",
+  "abstract": "A photovoltaic device comprising a heterojunction is disclosed. The improved encapsulation increases power conversion efficiency up to 22% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Hanbit Solar Co., Ltd."
+  ],
+  "inventors": [
+   "Michael Braun",
+   "David Chen",
+   "Emily Sato"
+  ],
+  "ipc": [
+   "H01L 31/0216",
+   "H01L 31/042"
+  ],
+  "app_date": "2023-09-17",
+  "pub_date": "2025-06-25",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2023101012",
+  "title": "Silicon solar cell with flexible substrate",
+  "abstract": "A photovoltaic device comprising a flexible substrate is disclosed. The improved transparent conductive layer increases power conversion efficiency up to 21% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Heliotech GmbH"
+  ],
+  "inventors": [
+   "James Park",
+   "David Chen"
+  ],
+  "ipc": [
+   "H01L 31/042"
+  ],
+  "app_date": "2023-02-03",
+  "pub_date": "2024-04-05",
+  "country": "US",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "TW23101678",
+  "title": "太陽能模組高效率電力調節裝置",
+  "abstract": "本創作揭示一種高效率之太陽能電池技術，藉由改良透明導電層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達30%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "晶陽半導體股份有限公司"
+  ],
+  "inventors": [
+   "蔡承翰",
+   "黃淑芬"
+  ],
+  "ipc": [
+   "H02S 40/34"
+  ],
+  "app_date": "2023-08-22",
+  "pub_date": "2024-07-10",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2023101048",
+  "title": "Purification of solar-grade silicon heterojunction",
+  "abstract": "A photovoltaic device comprising a heterojunction is disclosed. The improved passivation increases power conversion efficiency up to 30% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "GreenVolt Energy Corp."
+  ],
+  "inventors": [
+   "David Chen"
+  ],
+  "ipc": [
+   "C01B 33/02",
+   "H01G 9/20"
+  ],
+  "app_date": "2023-03-01",
+  "pub_date": "2024-01-01",
+  "country": "US",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "CN2023100711",
+  "title": "太陽能發電奈米結構併網控制系統",
+  "abstract": "本創作揭示一種奈米結構之太陽能電池技術，藉由改良串接製程，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達31%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "騰暉太陽能股份有限公司"
+  ],
+  "inventors": [
+   "蔡承翰",
+   "張美玲"
+  ],
+  "ipc": [
+   "H02J 3/38",
+   "H01L 31/18"
+  ],
+  "app_date": "2023-08-25",
+  "pub_date": "2025-02-21",
+  "country": "CN",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2024101100",
+  "title": "Anti-reflective coating passivation layer for solar cells",
+  "abstract": "A photovoltaic device comprising a passivation layer is disclosed. The improved passivation increases power conversion efficiency up to 19% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Nichiyo Denki K.K."
+  ],
+  "inventors": [
+   "James Park",
+   "Anna Kim"
+  ],
+  "ipc": [
+   "H01L 31/0216",
+   "H01L 31/054"
+  ],
+  "app_date": "2024-06-22",
+  "pub_date": "2026-06-24",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW24101692",
+  "title": "太陽能級多晶矽高效率純化方法",
+  "abstract": "本創作揭示一種高效率之太陽能電池技術，藉由改良封裝材料，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達27%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "旭日能源股份有限公司",
+   "永晴光電股份有限公司"
+  ],
+  "inventors": [
+   "張美玲",
+   "林志明"
+  ],
+  "ipc": [
+   "C01B 33/02",
+   "H01L 31/0216"
+  ],
+  "app_date": "2024-05-25",
+  "pub_date": "2026-05-16",
+  "country": "TW",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "US2024101171",
+  "title": "Grid-tied photovoltaic quantum dot layer control system",
+  "abstract": "A photovoltaic device comprising a quantum dot layer is disclosed. The improved interconnection process increases power conversion efficiency up to 27% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "GreenVolt Energy Corp."
+  ],
+  "inventors": [
+   "Yuki Tanaka"
+  ],
+  "ipc": [
+   "H02J 3/38"
+  ],
+  "app_date": "2024-09-28",
+  "pub_date": "2025-11-13",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW24101783",
+  "title": "太陽能板奈米結構支架系統",
+  "abstract": "本創作揭示一種奈米結構之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達22%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "騰暉太陽能股份有限公司"
+  ],
+  "inventors": [
+   "黃淑芬",
+   "張美玲",
+   "劉思涵"
+  ],
+  "ipc": [
+   "H02S 20/32"
+  ],
+  "app_date": "2024-12-02",
+  "pub_date": "2025-05-09",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2024101194",
+  "title": "Concentrator photovoltaic bifacial design",
+  "abstract": "A photovoltaic device comprising a bifacial design is disclosed. The improved transparent conductive layer increases power conversion efficiency up to 20% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Hanbit Solar Co., Ltd.",
+   "永晴光電股份有限公司"
+  ],
+  "inventors": [
+   "Michael Braun"
+  ],
+  "ipc": [
+   "H01L 31/054"
+  ],
+  "app_date": "2024-09-27",
+  "pub_date": "2026-07-16",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW24101824",
+  "title": "鈣鈦礦太陽能電池可撓式及其製法",
+  "abstract": "本創作揭示一種可撓式之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達18%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "永晴光電股份有限公司",
+   "旭日能源股份有限公司"
+  ],
+  "inventors": [
+   "劉思涵"
+  ],
+  "ipc": [
+   "H10K 30/50",
+   "H02S 40/34"
+  ],
+  "app_date": "2024-06-02",
+  "pub_date": "2025-05-01",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2024101271",
+  "title": "Silicon solar cell with quantum dot layer",
+  "abstract": "A photovoltaic device comprising a quantum dot layer is disclosed. The improved interconnection process increases power conversion efficiency up to 19% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Nichiyo Denki K.K.",
+   "光宇綠能科技股份有限公司"
+  ],
+  "inventors": [
+   "Anna Kim"
+  ],
+  "ipc": [
+   "H01L 31/042"
+  ],
+  "app_date": "2024-07-12",
+  "pub_date": "2025-03-25",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2024101320",
+  "title": "Purification of solar-grade silicon tandem junction",
+  "abstract": "A photovoltaic device comprising a tandem junction is disclosed. The improved encapsulation increases power conversion efficiency up to 28% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "SunCore Materials Inc."
+  ],
+  "inventors": [
+   "Yuki Tanaka"
+  ],
+  "ipc": [
+   "C01B 33/02"
+  ],
+  "app_date": "2024-07-04",
+  "pub_date": "2026-06-06",
+  "country": "US",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "KR2024100546",
+  "title": "Anti-reflective coating heterojunction for solar cells",
+  "abstract": "A photovoltaic device comprising a heterojunction is disclosed. The improved electrode structure increases power conversion efficiency up to 28% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Nichiyo Denki K.K."
+  ],
+  "inventors": [
+   "Yuki Tanaka",
+   "Emily Sato"
+  ],
+  "ipc": [
+   "H01L 31/0216"
+  ],
+  "app_date": "2024-03-19",
+  "pub_date": "2025-08-27",
+  "country": "KR",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2024101353",
+  "title": "Grid-tied photovoltaic textured surface control system",
+  "abstract": "A photovoltaic device comprising a textured surface is disclosed. The improved encapsulation increases power conversion efficiency up to 23% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Heliotech GmbH",
+   "旭日能源股份有限公司"
+  ],
+  "inventors": [
+   "James Park",
+   "Yuki Tanaka",
+   "David Chen"
+  ],
+  "ipc": [
+   "H02J 3/38",
+   "H01L 31/18"
+  ],
+  "app_date": "2024-07-11",
+  "pub_date": "2025-07-27",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2024101400",
+  "title": "Method for manufacturing solar cell bifacial design",
+  "abstract": "A photovoltaic device comprising a bifacial design is disclosed. The improved passivation increases power conversion efficiency up to 28% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Hanbit Solar Co., Ltd."
+  ],
+  "inventors": [
+   "James Park"
+  ],
+  "ipc": [
+   "H01L 31/18",
+   "H01L 31/042"
+  ],
+  "app_date": "2024-02-15",
+  "pub_date": "2026-07-11",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2024101448",
+  "title": "Photovoltaic module bifacial design power conditioning",
+  "abstract": "A photovoltaic device comprising a bifacial design is disclosed. The improved encapsulation increases power conversion efficiency up to 18% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Nichiyo Denki K.K."
+  ],
+  "inventors": [
+   "Emily Sato"
+  ],
+  "ipc": [
+   "H02S 40/34",
+   "H01G 9/20"
+  ],
+  "app_date": "2024-02-14",
+  "pub_date": "2026-06-03",
+  "country": "US",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "TW24101913",
+  "title": "太陽能電池背接觸製造方法",
+  "abstract": "本創作揭示一種背接觸之太陽能電池技術，藉由改良鈍化層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達19%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "永晴光電股份有限公司"
+  ],
+  "inventors": [
+   "吳宗翰",
+   "蔡承翰"
+  ],
+  "ipc": [
+   "H01L 31/18",
+   "H01L 31/042"
+  ],
+  "app_date": "2024-06-22",
+  "pub_date": "2025-06-17",
+  "country": "TW",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "TW24102003",
+  "title": "太陽能電池奈米結構製造方法",
+  "abstract": "本創作揭示一種奈米結構之太陽能電池技術，藉由改良串接製程，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達25%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "旭日能源股份有限公司",
+   "GreenVolt Energy Corp."
+  ],
+  "inventors": [
+   "張美玲",
+   "林志明"
+  ],
+  "ipc": [
+   "H01L 31/18"
+  ],
+  "app_date": "2024-02-13",
+  "pub_date": "2025-10-10",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2024101461",
+  "title": "Purification of solar-grade silicon quantum dot layer",
+  "abstract": "A photovoltaic device comprising a quantum dot layer is disclosed. The improved electrode structure increases power conversion efficiency up to 24% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Hanbit Solar Co., Ltd."
+  ],
+  "inventors": [
+   "Michael Braun",
+   "Anna Kim",
+   "Yuki Tanaka"
+  ],
+  "ipc": [
+   "C01B 33/02"
+  ],
+  "app_date": "2024-10-03",
+  "pub_date": "2026-03-03",
+  "country": "US",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "US2024101515",
+  "title": "Concentrator photovoltaic thin-film stack",
+  "abstract": "A photovoltaic device comprising a thin-film stack is disclosed. The improved encapsulation increases power conversion efficiency up to 20% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "SunCore Materials Inc."
+  ],
+  "inventors": [
+   "Emily Sato",
+   "David Chen"
+  ],
+  "ipc": [
+   "H01L 31/054"
+  ],
+  "app_date": "2024-08-10",
+  "pub_date": "2026-08-01",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW24102015",
+  "title": "太陽能板背接觸支架系統",
+  "abstract": "本創作揭示一種背接觸之太陽能電池技術，藉由改良透明導電層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達31%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "晶陽半導體股份有限公司"
+  ],
+  "inventors": [
+   "黃淑芬"
+  ],
+  "ipc": [
+   "H02S 20/32",
+   "H02J 3/38"
+  ],
+  "app_date": "2024-07-19",
+  "pub_date": "2025-03-17",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW24102019",
+  "title": "太陽能電池抗反射奈米結構鍍膜",
+  "abstract": "本創作揭示一種奈米結構之太陽能電池技術，藉由改良封裝材料，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達21%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "晶陽半導體股份有限公司"
+  ],
+  "inventors": [
+   "鄭家豪"
+  ],
+  "ipc": [
+   "H01L 31/0216",
+   "H02S 20/32"
+  ],
+  "app_date": "2024-08-02",
+  "pub_date": "2026-09-08",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW24102032",
+  "title": "太陽能板薄膜化支架系統",
+  "abstract": "本創作揭示一種薄膜化之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達25%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "旭日能源股份有限公司"
+  ],
+  "inventors": [
+   "吳宗翰",
+   "王建宏"
+  ],
+  "ipc": [
+   "H02S 20/32"
+  ],
+  "app_date": "2024-02-06",
+  "pub_date": "2025-05-13",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2025101569",
+  "title": "Grid-tied photovoltaic passivation layer control system",
+  "abstract": "A photovoltaic device comprising a passivation layer is disclosed. The improved encapsulation increases power conversion efficiency up to 20% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "SunCore Materials Inc.",
+   "光宇綠能科技股份有限公司"
+  ],
+  "inventors": [
+   "Anna Kim"
+  ],
+  "ipc": [
+   "H02J 3/38"
+  ],
+  "app_date": "2025-04-09",
+  "pub_date": "2026-09-03",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2025101626",
+  "title": "Perovskite solar cell with tandem junction",
+  "abstract": "A photovoltaic device comprising a tandem junction is disclosed. The improved interconnection process increases power conversion efficiency up to 29% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Nichiyo Denki K.K."
+  ],
+  "inventors": [
+   "Emily Sato",
+   "James Park",
+   "Michael Braun"
+  ],
+  "ipc": [
+   "H10K 30/50",
+   "H01G 9/20"
+  ],
+  "app_date": "2025-06-22",
+  "pub_date": "2026-11-27",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "JP2025100502",
+  "title": "Perovskite solar cell with passivation layer",
+  "abstract": "A photovoltaic device comprising a passivation layer is disclosed. The improved interconnection process increases power conversion efficiency up to 23% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "SunCore Materials Inc."
+  ],
+  "inventors": [
+   "Yuki Tanaka",
+   "James Park"
+  ],
+  "ipc": [
+   "H10K 30/50",
+   "H02S 40/34"
+  ],
+  "app_date": "2025-10-10",
+  "pub_date": "2026-04-26",
+  "country": "JP",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "JP2025100592",
+  "title": "Method for manufacturing solar cell nano-wire array",
+  "abstract": "A photovoltaic device comprising a nano-wire array is disclosed. The improved transparent conductive layer increases power conversion efficiency up to 29% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "SunCore Materials Inc."
+  ],
+  "inventors": [
+   "James Park",
+   "Anna Kim",
+   "David Chen"
+  ],
+  "ipc": [
+   "H01L 31/18"
+  ],
+  "app_date": "2025-10-04",
+  "pub_date": "2026-12-07",
+  "country": "JP",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "US2025101680",
+  "title": "Method for manufacturing solar cell passivation layer",
+  "abstract": "A photovoltaic device comprising a passivation layer is disclosed. The improved interconnection process increases power conversion efficiency up to 24% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Nichiyo Denki K.K."
+  ],
+  "inventors": [
+   "Emily Sato",
+   "David Chen"
+  ],
+  "ipc": [
+   "H01L 31/18",
+   "C01B 33/02"
+  ],
+  "app_date": "2025-01-24",
+  "pub_date": "2026-08-04",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2025101702",
+  "title": "Solar panel mounting system with bifacial design",
+  "abstract": "A photovoltaic device comprising a bifacial design is disclosed. The improved passivation increases power conversion efficiency up to 25% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "GreenVolt Energy Corp."
+  ],
+  "inventors": [
+   "Emily Sato"
+  ],
+  "ipc": [
+   "H02S 20/32"
+  ],
+  "app_date": "2025-02-17",
+  "pub_date": "2026-12-20",
+  "country": "US",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "US2025101744",
+  "title": "Method for manufacturing solar cell heterojunction",
+  "abstract": "A photovoltaic device comprising a heterojunction is disclosed. The improved electrode structure increases power conversion efficiency up to 23% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Heliotech GmbH"
+  ],
+  "inventors": [
+   "Anna Kim"
+  ],
+  "ipc": [
+   "H01L 31/18"
+  ],
+  "app_date": "2025-01-16",
+  "pub_date": "2026-03-09",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2025101815",
+  "title": "Solar panel mounting system with thin-film stack",
+  "abstract": "A photovoltaic device comprising a thin-film stack is disclosed. The improved interconnection process increases power conversion efficiency up to 23% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "GreenVolt Energy Corp."
+  ],
+  "inventors": [
+   "Michael Braun",
+   "Yuki Tanaka",
+   "Emily Sato"
+  ],
+  "ipc": [
+   "H02S 20/32"
+  ],
+  "app_date": "2025-08-05",
+  "pub_date": "2026-02-27",
+  "country": "US",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "JP2025100631",
+  "title": "Grid-tied photovoltaic bifacial design control system",
+  "abstract": "A photovoltaic device comprising a bifacial design is disclosed. The improved interconnection process increases power conversion efficiency up to 29% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Heliotech GmbH"
+  ],
+  "inventors": [
+   "Yuki Tanaka",
+   "David Chen",
+   "Emily Sato"
+  ],
+  "ipc": [
+   "H02J 3/38",
+   "H02S 20/32"
+  ],
+  "app_date": "2025-04-04",
+  "pub_date": "2027-11-08",
+  "country": "JP",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "US2025101819",
+  "title": "Perovskite solar cell with heterojunction",
+  "abstract": "A photovoltaic device comprising a heterojunction is disclosed. The improved interconnection process increases power conversion efficiency up to 20% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "SunCore Materials Inc."
+  ],
+  "inventors": [
+   "Emily Sato",
+   "Yuki Tanaka",
+   "James Park"
+  ],
+  "ipc": [
+   "H10K 30/50"
+  ],
+  "app_date": "2025-07-22",
+  "pub_date": "2027-09-11",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW25102042",
+  "title": "太陽能模組多接面電力調節裝置",
+  "abstract": "本創作揭示一種多接面之太陽能電池技術，藉由改良鈍化層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達26%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "旭日能源股份有限公司"
+  ],
+  "inventors": [
+   "蔡承翰"
+  ],
+  "ipc": [
+   "H02S 40/34"
+  ],
+  "app_date": "2025-10-03",
+  "pub_date": "2026-07-10",
+  "country": "TW",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "TW25102058",
+  "title": "染料敏化太陽能電池薄膜化電極",
+  "abstract": "本創作揭示一種薄膜化之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達25%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "永晴光電股份有限公司"
+  ],
+  "inventors": [
+   "李俊賢",
+   "林志明",
+   "黃淑芬"
+  ],
+  "ipc": [
+   "H01G 9/20",
+   "H02S 20/32"
+  ],
+  "app_date": "2025-11-02",
+  "pub_date": "2027-10-27",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "JP2025100688",
+  "title": "Solar panel mounting system with flexible substrate",
+  "abstract": "A photovoltaic device comprising a flexible substrate is disclosed. The improved encapsulation increases power conversion efficiency up to 26% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Hanbit Solar Co., Ltd."
+  ],
+  "inventors": [
+   "James Park",
+   "Yuki Tanaka"
+  ],
+  "ipc": [
+   "H02S 20/32"
+  ],
+  "app_date": "2025-09-03",
+  "pub_date": "2027-04-02",
+  "country": "JP",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "US2025101873",
+  "title": "Purification of solar-grade silicon self-cleaning surface",
+  "abstract": "A photovoltaic device comprising a self-cleaning surface is disclosed. The improved passivation increases power conversion efficiency up to 31% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Hanbit Solar Co., Ltd."
+  ],
+  "inventors": [
+   "Emily Sato",
+   "David Chen"
+  ],
+  "ipc": [
+   "C01B 33/02"
+  ],
+  "app_date": "2025-11-24",
+  "pub_date": "2026-09-10",
+  "country": "US",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "JP2025100756",
+  "title": "Concentrator photovoltaic tandem junction",
+  "abstract": "A photovoltaic device comprising a tandem junction is disclosed. The improved transparent conductive layer increases power conversion efficiency up to 18% while reducing manufacturing cost, suitable for rooftop and utility-scale solar power installations.",
+  "applicants": [
+   "Hanbit Solar Co., Ltd."
+  ],
+  "inventors": [
+   "Yuki Tanaka",
+   "James Park"
+  ],
+  "ipc": [
+   "H01L 31/054",
+   "H10K 30/50"
+  ],
+  "app_date": "2025-05-07",
+  "pub_date": "2026-01-26",
+  "country": "JP",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW25102110",
+  "title": "鈣鈦礦太陽能電池薄膜化及其製法",
+  "abstract": "本創作揭示一種薄膜化之太陽能電池技術，藉由改良鈍化層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達24%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "晶陽半導體股份有限公司"
+  ],
+  "inventors": [
+   "蔡承翰"
+  ],
+  "ipc": [
+   "H10K 30/50",
+   "H01G 9/20"
+  ],
+  "app_date": "2025-04-26",
+  "pub_date": "2027-11-17",
+  "country": "TW",
+  "kind": "B",
+  "url": ""
+ },
+ {
+  "doc_id": "CN2025100752",
+  "title": "太陽能電池抗反射自清潔鍍膜",
+  "abstract": "本創作揭示一種自清潔之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達28%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "光宇綠能科技股份有限公司"
+  ],
+  "inventors": [
+   "林志明"
+  ],
+  "ipc": [
+   "H01L 31/0216"
+  ],
+  "app_date": "2025-06-27",
+  "pub_date": "2026-03-27",
+  "country": "CN",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "CN2025100814",
+  "title": "太陽能模組雙面受光電力調節裝置",
+  "abstract": "本創作揭示一種雙面受光之太陽能電池技術，藉由改良電極結構，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達22%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "光宇綠能科技股份有限公司",
+   "旭日能源股份有限公司"
+  ],
+  "inventors": [
+   "陳雅婷",
+   "林志明"
+  ],
+  "ipc": [
+   "H02S 40/34",
+   "H01G 9/20"
+  ],
+  "app_date": "2025-06-22",
+  "pub_date": "2026-02-19",
+  "country": "CN",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "CN2025100882",
+  "title": "鈣鈦礦太陽能電池模組化及其製法",
+  "abstract": "本創作揭示一種模組化之太陽能電池技術，藉由改良串接製程，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達23%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "光宇綠能科技股份有限公司"
+  ],
+  "inventors": [
+   "劉思涵",
+   "蔡承翰"
+  ],
+  "ipc": [
+   "H10K 30/50",
+   "H01L 31/0216"
+  ],
+  "app_date": "2025-10-15",
+  "pub_date": "2027-02-13",
+  "country": "CN",
+  "kind": "A",
+  "url": ""
+ },
+ {
+  "doc_id": "TW25102187",
+  "title": "太陽能發電雙面受光併網控制系統",
+  "abstract": "本創作揭示一種雙面受光之太陽能電池技術，藉由改良透明導電層，提升光電轉換效率並降低製造成本。實施例顯示轉換效率可達28%，適用於屋頂型與地面型太陽能發電系統。",
+  "applicants": [
+   "永晴光電股份有限公司"
+  ],
+  "inventors": [
+   "陳雅婷",
+   "劉思涵"
+  ],
+  "ipc": [
+   "H02J 3/38"
+  ],
+  "app_date": "2025-01-21",
+  "pub_date": "2026-11-18",
+  "country": "TW",
+  "kind": "A",
+  "url": ""
+ }
+]

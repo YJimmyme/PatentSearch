@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "patentsearch"
+version = "0.1.0"
+description = "定期專利檢索與分析輔助工具：多來源檢索（GPSS、PatentsView）、專利佈局、技術熱點分析與 HTML 報告"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+    "requests>=2.28",
+    "PyYAML>=6.0",
+]
+
+[project.scripts]
+patentsearch = "patentsearch.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["patentsearch*"]
