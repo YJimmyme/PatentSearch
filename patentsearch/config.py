@@ -17,6 +17,13 @@ DEFAULT_CONFIG: Dict[str, Any] = {
         "max_table_rows": 300,     # 報告中「全部專利」表格列數上限
         "recent_years": 3,          # 新興技術分析的近年視窗
     },
+    "tree": {                       # 技術樹（逐層限縮索引）
+        "max_depth": 5,             # 最多展開層數
+        "min_count": 2,             # 子節點最少件數（低於併入「其他」）
+        "leaf_size": 8,             # 件數 ≤ 此值就不再往下分
+        "top_children": 8,          # 每層最多子節點數
+        "key_patents_per_node": 5,  # 每節點列出的代表專利數
+    },
     "schedule": {
         "every": "daily",          # daily / weekly / hourly / 30m / 6h
         "at": "07:30",             # daily/weekly 的執行時刻
@@ -141,6 +148,14 @@ report:
   output_dir: reports               # 報告輸出目錄
   max_table_rows: 300               # 報告內專利明細表最多列數
   recent_years: 3                   # 新興技術分析採用的「近 N 年」視窗
+
+# 技術樹（決策樹式逐層限縮索引）
+tree:
+  max_depth: 5                      # 最多展開層數（IPC 大類→類→次類→主目→關鍵詞）
+  min_count: 2                      # 子節點最少件數，低於此併入「其他」
+  leaf_size: 8                      # 節點件數 ≤ 此值就不再往下分
+  top_children: 8                   # 每層最多保留的子節點數
+  key_patents_per_node: 5           # 每個節點列出的代表專利數
 
 # 定期檢索排程（patentsearch watch 使用）
 schedule:

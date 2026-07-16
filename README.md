@@ -17,6 +17,8 @@
 - **定期檢索**：內建排程器（每日／每週／每 N 小時），也可搭配 crontab
 - **去重與新案偵測**：SQLite 儲存，每次執行自動比對出「本次新增」案件
 - **IPTECH 式分析**（詳見下方〈分析功能〉）
+- **技術樹（決策樹式逐層限縮）**：由粗到細一路點開節點，
+  索引到最關鍵、最聚焦的少數專利（詳見下方〈技術樹〉）
 - **單檔 HTML 報告**：內嵌 SVG 圖表，離線可開、可直接列印或轉寄
 - **CSV 匯出**：Excel 直接開啟（UTF-8 BOM）
 - **完成通知**：Email（SMTP）或 Webhook（Slack / Teams 相容）
@@ -137,6 +139,7 @@ Windows 可用「工作排程器」建立同樣的 `python -m patentsearch run` 
 | `patentsearch run -t 太陽能電池` | 只執行單一主題 |
 | `patentsearch watch` | 常駐模式，依 `schedule` 設定定期執行 |
 | `patentsearch analyze` | 不重新檢索，用資料庫既有資料重建報告 |
+| `patentsearch tree -t 太陽能電池` | 重建該主題的技術樹 HTML（`--print` 改印 ASCII 樹） |
 | `patentsearch search -q "固態電池,solid state battery" -s gpss` | 臨時檢索（可加 `--save-topic` 存入主題） |
 | `patentsearch list` | 各主題累計統計與最近執行紀錄 |
 | `patentsearch export -t 太陽能電池` | 匯出該主題全部專利 CSV |
@@ -158,6 +161,28 @@ Windows 可用「工作排程器」建立同樣的 `python -m patentsearch run` 
 | 主要發明人 | 核心研發人員 |
 | 本次新增專利 | 與上次執行比對出的新案清單（定期監控的重點） |
 | 專利明細 | 全部案件表格（含連結），另有完整 CSV |
+
+## 技術樹：決策樹式逐層限縮索引
+
+![技術樹範例](docs/tree_sample.png)
+
+每次 `run` / `analyze` 會一併產出 `reports/tree_主題.html`（主報告
+右上角也有連結）。它把主題的全部專利做成一棵可逐層點開的樹：
+
+```
+全部專利 → IPC 大類 → IPC 類 → IPC 次類 → IPC 主目 → 關鍵詞
+```
+
+- **每往下一層，條件就更限縮**：以各案第一個 IPC（主分類）歸類，
+  子節點互斥；件數太少的子節點自動併入「其他」，
+  只有一個子節點的層級會自動跳過。
+- **關鍵詞層用「鑑別詞」分群**：自動剔除整個主題到處都出現的
+  樣板詞，只留下該節點特有的技術用語（中英文皆可，無需斷詞套件）。
+- **每個節點列出「代表專利」**，評分公式透明：
+  關鍵詞命中（標題 ×3／摘要 ×1）＋已公告 +2 ＋新近度 0~3 ＋ IPC 廣度 ≤3。
+  一路展開到葉節點，就是這條技術路徑上最關鍵的少數案件。
+- 樹的深度、節點數、代表專利數都可在 `config.yaml` 的 `tree:` 區塊調整；
+  `patentsearch tree -t 主題 --print` 可直接在終端機看 ASCII 樹。
 
 ## 設定檔說明
 
@@ -198,14 +223,14 @@ patentsearch/
 ├── scheduler.py            # 輕量排程器（watch 模式）
 ├── notify.py               # Email / Webhook 通知
 ├── sources/                # 檢索來源轉接器（GPSS、PatentsView、localjson）
-├── analysis/               # 趨勢、佈局矩陣、熱點、新興技術、關鍵詞
-└── report/                 # SVG 圖表與單檔 HTML 報告、CSV 匯出
+├── analysis/               # 趨勢、佈局矩陣、熱點、新興技術、關鍵詞、技術樹
+└── report/                 # SVG 圖表、HTML 報告、技術樹頁面、CSV 匯出
 ```
 
 ## 測試
 
 ```bash
-python3 -m unittest discover -s tests -v    # 50 個測試，涵蓋端到端流程
+python3 -m unittest discover -s tests -v    # 61 個測試，涵蓋端到端流程
 ```
 
 ## 限制與免責

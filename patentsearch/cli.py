@@ -20,11 +20,12 @@ from typing import List, Optional
 
 from patentsearch import __version__
 from patentsearch.analysis import analyze_topic
+from patentsearch.analysis.tree import build_tree, format_tree_text
 from patentsearch.config import (ConfigError, load_config, topic_sources,
                                  write_template)
 from patentsearch.models import Patent
 from patentsearch.notify import notify_all
-from patentsearch.report import export_csv, write_report
+from patentsearch.report import export_csv, write_report, write_tree_report
 from patentsearch.scheduler import run_forever
 from patentsearch.sources import SOURCE_REGISTRY, SourceError, create_source
 from patentsearch.storage import Store
@@ -73,15 +74,18 @@ def run_topic(cfg: dict, store: Store, topic: dict,
     report_path = ""
     if make_report and all_patents:
         out_dir = cfg["report"]["output_dir"]
+        tree_path = _write_tree(cfg, name, all_patents, keywords)
         report_path = write_report(
             analysis, out_dir, sources=sources,
             max_table_rows=int(cfg["report"].get("max_table_rows", 300)),
+            tree_href=os.path.basename(tree_path),
         )
         csv_path = os.path.join(
             out_dir, f"patents_{_safe(name)}.csv")
         export_csv(all_patents, csv_path)
-        log(f"  報告：{report_path}")
-        log(f"  CSV ：{csv_path}")
+        log(f"  報告　：{report_path}")
+        log(f"  技術樹：{tree_path}")
+        log(f"  CSV 　：{csv_path}")
 
     return {
         "topic": name,
@@ -113,6 +117,24 @@ def run_all(cfg: dict, only_topic: Optional[str] = None,
 def _safe(name: str) -> str:
     import re
     return re.sub(r"[^\w一-鿿-]+", "_", name).strip("_") or "topic"
+
+
+def _write_tree(cfg: dict, topic_name: str, patents: List[Patent],
+                keywords: List[str]) -> str:
+    """建立技術樹並輸出 HTML，回傳檔案路徑。"""
+    tcfg = cfg.get("tree") or {}
+    root = build_tree(
+        patents, search_keywords=keywords,
+        max_depth=int(tcfg.get("max_depth", 5)),
+        min_count=int(tcfg.get("min_count", 2)),
+        leaf_size=int(tcfg.get("leaf_size", 8)),
+        top_children=int(tcfg.get("top_children", 8)),
+        key_patents_per_node=int(tcfg.get("key_patents_per_node", 5)),
+    )
+    return write_tree_report(
+        topic_name, root, cfg["report"]["output_dir"],
+        back_href=f"latest_{_safe(topic_name)}.html",
+    )
 
 
 # ---------------------------------------------------------------- 子指令
@@ -171,12 +193,51 @@ def cmd_analyze(args) -> int:
                 t["name"], patents, search_keywords=t.get("keywords") or [],
                 recent_years=int(cfg["report"].get("recent_years", 3)),
             )
+            tree_path = _write_tree(cfg, t["name"], patents,
+                                    list(t.get("keywords") or []))
             path = write_report(
                 analysis, cfg["report"]["output_dir"],
                 sources=topic_sources(cfg, t),
                 max_table_rows=int(cfg["report"].get("max_table_rows", 300)),
+                tree_href=os.path.basename(tree_path),
             )
             log(f"已重建報告：{path}")
+            log(f"已重建技術樹：{tree_path}")
+    return 0
+
+
+def cmd_tree(args) -> int:
+    """建立／顯示技術樹（決策樹式逐層限縮索引）。"""
+    cfg = load_config(args.config)
+    topic_cfg = next((t for t in (cfg.get("topics") or [])
+                      if t["name"] == args.topic), None)
+    keywords = list(topic_cfg.get("keywords") or []) if topic_cfg else []
+    with Store(cfg["storage"]["db_path"]) as store:
+        patents = store.patents_for_topic(args.topic)
+    if not patents:
+        log(f"主題「{args.topic}」資料庫中沒有資料，請先執行 run。")
+        return 1
+
+    tcfg = dict(cfg.get("tree") or {})
+    if args.depth is not None:
+        tcfg["max_depth"] = args.depth
+    if args.leaf_size is not None:
+        tcfg["leaf_size"] = args.leaf_size
+    cfg["tree"] = tcfg
+
+    if args.print_tree:
+        root = build_tree(
+            patents, search_keywords=keywords,
+            max_depth=int(tcfg.get("max_depth", 5)),
+            min_count=int(tcfg.get("min_count", 2)),
+            leaf_size=int(tcfg.get("leaf_size", 8)),
+            top_children=int(tcfg.get("top_children", 8)),
+        )
+        log(format_tree_text(root))
+        return 0
+
+    path = _write_tree(cfg, args.topic, patents, keywords)
+    log(f"技術樹已輸出：{path}")
     return 0
 
 
@@ -288,6 +349,16 @@ def build_parser() -> argparse.ArgumentParser:
     add_config(p)
     p.add_argument("--topic", "-t", help="只重建指定主題")
     p.set_defaults(func=cmd_analyze)
+
+    p = sub.add_parser("tree", help="技術樹：決策樹式逐層限縮索引")
+    add_config(p)
+    p.add_argument("--topic", "-t", required=True)
+    p.add_argument("--depth", type=int, help="最多展開層數（預設取設定檔）")
+    p.add_argument("--leaf-size", type=int,
+                   help="節點件數 ≤ 此值就不再往下分")
+    p.add_argument("--print", dest="print_tree", action="store_true",
+                   help="改在終端機印出 ASCII 樹（不輸出 HTML）")
+    p.set_defaults(func=cmd_tree)
 
     p = sub.add_parser("search", help="臨時檢索（不需設定主題）")
     add_config(p)

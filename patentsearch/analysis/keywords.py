@@ -24,6 +24,13 @@ _EN_STOPWORDS = {
     "present", "invention", "disclosure", "disclosed", "embodiment",
     "embodiments", "first", "second", "third", "plurality", "according",
     "more", "other", "same", "unit", "units", "part", "parts",
+    "reducing", "reduced", "reduces", "increasing", "increases",
+    "increased", "improved", "improves", "improving", "thereby",
+    "further", "suitable", "configured", "formed", "having",
+    "layer", "layers", "member", "members", "portion", "portions",
+    "surface", "surfaces", "material", "materials",
+    "while", "during", "between", "without", "within", "above",
+    "below", "upon", "via", "per", "both", "either", "any", "all",
 }
 
 # 中文停用詞：專利文件常見的功能詞與樣板詞
@@ -33,6 +40,9 @@ _ZH_STOPWORDS = {
     "方法", "裝置", "系統", "結構", "及其", "以及", "或其", "之一",
     "可以", "能夠", "進行", "利用", "形成", "設置", "配置", "複數",
 }
+
+# 中文功能字：n-gram 若含這些字幾乎必為跨詞雜訊（如「並降低製」），直接剔除
+_ZH_FUNC_CHARS = set("的之且並與及或於係為者所將已其此該即若則亦藉俾乃每仍又")
 
 _ZH_CHAR = r"一-鿿"
 _ZH_RUN_RE = re.compile(f"[{_ZH_CHAR}]+")
@@ -44,14 +54,17 @@ def english_tokens(text: str) -> List[str]:
     return [t for t in tokens if t not in _EN_STOPWORDS and len(t) >= 3]
 
 
-def chinese_ngrams(text: str, n_min: int = 2, n_max: int = 4) -> List[str]:
+def chinese_ngrams(text: str, n_min: int = 2, n_max: int = 6) -> List[str]:
     grams: List[str] = []
     for run in _ZH_RUN_RE.findall(text or ""):
         for n in range(n_min, n_max + 1):
             for i in range(len(run) - n + 1):
                 g = run[i:i + n]
-                if g not in _ZH_STOPWORDS:
-                    grams.append(g)
+                if g in _ZH_STOPWORDS:
+                    continue
+                if any(ch in _ZH_FUNC_CHARS for ch in g):
+                    continue
+                grams.append(g)
     return grams
 
 
@@ -73,6 +86,47 @@ def _collapse_substrings(counts: Counter, top_n: int) -> List[Tuple[str, int]]:
     return kept[:top_n]
 
 
+def doc_term_set(text: str) -> set:
+    """單篇文件的詞集合（中文 n-gram ∪ 英文詞），供文件頻率統計用。"""
+    return set(chinese_ngrams(text)) | set(english_tokens(text))
+
+
+def _is_excluded(term: str, excl_lowered: set) -> bool:
+    """排除詞比對：完全相同、或互為子字串都算排除。
+
+    例：排除「solar cell」時，「cell」「solar」也一併排除；
+    排除「太陽能電池」時，「電池」「太陽能電池模組」也排除。
+    """
+    t = term.lower()
+    return any(t == e or t in e or e in t for e in excl_lowered)
+
+
+def discriminative_terms(
+    doc_sets: List[set], global_df: Counter, global_n: int,
+    top_n: int = 12, exclude: Iterable[str] = (),
+    max_global_share: float = 0.35, min_count: int = 2,
+) -> List[Tuple[str, int]]:
+    """找出「這群文件特有」的鑑別詞。
+
+    - doc_sets：節點內每篇文件的詞集合（:func:`doc_term_set`）
+    - global_df / global_n：整個主題的詞文件頻率與文件總數
+    - max_global_share：全庫出現比例超過此值的詞視為樣板詞，剔除
+      （例如每篇摘要都寫「轉換效率」，對限縮沒有幫助）
+    """
+    excl = {e.lower() for e in exclude}
+    counts: Counter = Counter()
+    for s in doc_sets:
+        counts.update(s)
+    filtered: Counter = Counter()
+    for term, cnt in counts.items():
+        if cnt < min_count or _is_excluded(term, excl):
+            continue
+        if global_df.get(term, cnt) / max(global_n, 1) > max_global_share:
+            continue
+        filtered[term] = cnt
+    return _collapse_substrings(filtered, top_n)
+
+
 def top_keywords(texts: Iterable[str], top_n: int = 30,
                  exclude: Iterable[str] = ()) -> List[Tuple[str, int]]:
     """統計一批文字中的熱門關鍵詞（中英文混合）。
@@ -88,12 +142,12 @@ def top_keywords(texts: Iterable[str], top_n: int = 30,
 
     zh_top = _collapse_substrings(
         Counter({t: c for t, c in zh_counts.items()
-                 if c >= 2 and t.lower() not in excl}),
+                 if c >= 2 and not _is_excluded(t, excl)}),
         top_n,
     )
     en_top = [
         (t, c) for t, c in en_counts.most_common(top_n)
-        if c >= 2 and t not in excl
+        if c >= 2 and not _is_excluded(t, excl)
     ]
     merged = sorted(zh_top + en_top, key=lambda x: -x[1])
     return merged[:top_n]

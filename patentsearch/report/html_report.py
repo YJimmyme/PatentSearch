@@ -53,7 +53,8 @@ def _e(s) -> str:
 
 def render_report(a: TopicAnalysis, sources: Sequence[str] = (),
                   generated_at: Optional[datetime] = None,
-                  max_table_rows: int = 300) -> str:
+                  max_table_rows: int = 300,
+                  tree_href: Optional[str] = None) -> str:
     """把分析結果組成單檔 HTML 報告字串。"""
     now = generated_at or datetime.now()
     lo, hi = a.year_range
@@ -106,7 +107,10 @@ def render_report(a: TopicAnalysis, sources: Sequence[str] = (),
         "<header class='report'>",
         f"<h1>專利分析報告：{_e(a.topic)}</h1>",
         f"<div class='meta'>產生時間 {now:%Y-%m-%d %H:%M}｜資料來源 {_e(src_text)}"
-        f"｜年度範圍 {year_span}</div></header>",
+        f"｜年度範圍 {year_span}"
+        + (f"｜<a href='{_e(tree_href)}'>🌳 技術樹（逐層限縮索引）</a>"
+           if tree_href else "")
+        + "</div></header>",
 
         "<div class='cards'>",
         f"<div class='card'><div class='num'>{a.total}</div>"
@@ -184,14 +188,16 @@ def _safe_name(name: str) -> str:
 
 
 def write_report(a: TopicAnalysis, output_dir: str, sources: Sequence[str] = (),
-                 max_table_rows: int = 300) -> str:
+                 max_table_rows: int = 300,
+                 tree_href: Optional[str] = None) -> str:
     """輸出 HTML 報告，回傳檔案路徑。"""
     os.makedirs(output_dir, exist_ok=True)
     now = datetime.now()
     fname = f"report_{_safe_name(a.topic)}_{now:%Y%m%d_%H%M%S}.html"
     path = os.path.join(output_dir, fname)
     content = render_report(a, sources=sources, generated_at=now,
-                            max_table_rows=max_table_rows)
+                            max_table_rows=max_table_rows,
+                            tree_href=tree_href)
     with open(path, "w", encoding="utf-8") as f:
         f.write(content)
     # 同步更新 latest 捷徑，方便瀏覽器加書籤
