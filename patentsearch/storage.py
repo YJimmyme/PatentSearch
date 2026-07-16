@@ -43,6 +43,13 @@ CREATE TABLE IF NOT EXISTS runs (
     message TEXT DEFAULT '',
     ran_at TEXT NOT NULL
 );
+
+CREATE TABLE IF NOT EXISTS topics (
+    name TEXT PRIMARY KEY,
+    keywords TEXT NOT NULL,          -- JSON 陣列
+    sources TEXT DEFAULT '[]',        -- JSON 陣列（空 = 用所有 enabled 來源）
+    created_at TEXT NOT NULL
+);
 """
 
 
@@ -143,6 +150,105 @@ class Store:
             app_date=r["app_date"], pub_date=r["pub_date"],
             country=r["country"], kind=r["kind"], url=r["url"], raw=raw,
         )
+
+    def recent_patents(self, topic: str, limit: int = 20) -> List[Patent]:
+        """最近才收錄進資料庫的案件（Web 首頁「最新收錄」用）。"""
+        rows = self.conn.execute(
+            "SELECT * FROM patents WHERE topic=? "
+            "ORDER BY first_seen_at DESC, id DESC LIMIT ?",
+            (topic, limit),
+        ).fetchall()
+        return [self._row_to_patent(r) for r in rows]
+
+    def recent_patents_all(self, limit: int = 10) -> List[Patent]:
+        """跨主題的最新收錄案件。"""
+        rows = self.conn.execute(
+            "SELECT * FROM patents ORDER BY first_seen_at DESC, id DESC LIMIT ?",
+            (limit,),
+        ).fetchall()
+        return [self._row_to_patent(r) for r in rows]
+
+    def query_patents(self, topic: str, q: str = "", country: str = "",
+                      source: str = "", year_from: str = "", year_to: str = "",
+                      limit: int = 100, offset: int = 0):
+        """條件查詢專利清單，回傳 (patents, total)。
+
+        q 會比對號碼／名稱／摘要／申請人（LIKE）。
+        年度以申請年為準，無申請日時用公開/公告年。
+        """
+        where = ["topic=?"]
+        params: list = [topic]
+        if q:
+            where.append("(doc_id LIKE ? OR title LIKE ? OR abstract LIKE ? "
+                         "OR applicants LIKE ?)")
+            like = f"%{q}%"
+            params += [like, like, like, like]
+        if country:
+            where.append("country=?")
+            params.append(country)
+        if source:
+            where.append("source=?")
+            params.append(source)
+        year_expr = ("substr(CASE WHEN app_date!='' THEN app_date "
+                     "ELSE pub_date END, 1, 4)")
+        if year_from:
+            where.append(f"{year_expr} >= ?")
+            params.append(str(year_from))
+        if year_to:
+            where.append(f"{year_expr} <= ?")
+            params.append(str(year_to))
+        cond = " AND ".join(where)
+        total = self.conn.execute(
+            f"SELECT COUNT(*) AS n FROM patents WHERE {cond}", params
+        ).fetchone()["n"]
+        rows = self.conn.execute(
+            f"SELECT * FROM patents WHERE {cond} "
+            "ORDER BY app_date DESC, doc_id LIMIT ? OFFSET ?",
+            params + [limit, offset],
+        ).fetchall()
+        return [self._row_to_patent(r) for r in rows], total
+
+    def filter_options(self, topic: str) -> dict:
+        """專利清單頁篩選器的選項（國別、來源）。"""
+        countries = [r["country"] for r in self.conn.execute(
+            "SELECT DISTINCT country FROM patents WHERE topic=? AND country!='' "
+            "ORDER BY country", (topic,))]
+        sources = [r["source"] for r in self.conn.execute(
+            "SELECT DISTINCT source FROM patents WHERE topic=? ORDER BY source",
+            (topic,))]
+        return {"countries": countries, "sources": sources}
+
+    # ---- 主題（Web 平台建立的） ----
+
+    def save_topic(self, name: str, keywords: List[str],
+                   sources: Optional[List[str]] = None) -> None:
+        self.conn.execute(
+            "INSERT INTO topics (name, keywords, sources, created_at) "
+            "VALUES (?,?,?,?) ON CONFLICT(name) DO UPDATE SET "
+            "keywords=excluded.keywords, sources=excluded.sources",
+            (name, json.dumps(list(keywords), ensure_ascii=False),
+             json.dumps(list(sources or []), ensure_ascii=False), _now()),
+        )
+        self.conn.commit()
+
+    def list_topics(self) -> List[dict]:
+        rows = self.conn.execute(
+            "SELECT * FROM topics ORDER BY created_at").fetchall()
+        out = []
+        for r in rows:
+            out.append({
+                "name": r["name"],
+                "keywords": json.loads(r["keywords"] or "[]"),
+                "sources": json.loads(r["sources"] or "[]") or None,
+            })
+        return out
+
+    def delete_topic(self, name: str, purge_patents: bool = False) -> None:
+        self.conn.execute("DELETE FROM topics WHERE name=?", (name,))
+        if purge_patents:
+            self.conn.execute("DELETE FROM patents WHERE topic=?", (name,))
+            self.conn.execute("DELETE FROM runs WHERE topic=?", (name,))
+        self.conn.commit()
 
     # ---- 檢索歷史 ----
 

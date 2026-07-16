@@ -68,8 +68,25 @@ def chinese_ngrams(text: str, n_min: int = 2, n_max: int = 6) -> List[str]:
     return grams
 
 
+def _is_cjk_term(s: str) -> bool:
+    return bool(s) and all("一" <= ch <= "鿿" for ch in s)
+
+
+def _same_phrase(term: str, kept: str) -> bool:
+    """兩個中文 n-gram 是否為同一片語的錯位視窗。
+
+    例：「由改良電極結」與「改良電極結構」共享 4 字視窗「改良電極」，
+    視為同一片語，只保留一個。
+    """
+    if term in kept:
+        return True
+    if len(term) >= 4 and _is_cjk_term(term) and _is_cjk_term(kept):
+        return any(term[i:i + 4] in kept for i in range(len(term) - 3))
+    return False
+
+
 def _collapse_substrings(counts: Counter, top_n: int) -> List[Tuple[str, int]]:
-    """長詞優先：若短詞幾乎只出現在某個長詞裡，就把短詞去掉。
+    """長詞優先：把被長詞涵蓋（或錯位重疊）的短詞去掉。
 
     例：「太陽能電池」與「太陽能」次數相同時，只保留「太陽能電池」。
     """
@@ -77,7 +94,7 @@ def _collapse_substrings(counts: Counter, top_n: int) -> List[Tuple[str, int]]:
     kept: List[Tuple[str, int]] = []
     for term, cnt in sorted(candidates, key=lambda x: (-len(x[0]), -x[1])):
         covered = any(
-            term in longer and cnt <= l_cnt * 1.2
+            _same_phrase(term, longer) and cnt <= l_cnt * 1.2
             for longer, l_cnt in kept
         )
         if not covered:
@@ -128,17 +145,26 @@ def discriminative_terms(
 
 
 def top_keywords(texts: Iterable[str], top_n: int = 30,
-                 exclude: Iterable[str] = ()) -> List[Tuple[str, int]]:
+                 exclude: Iterable[str] = (),
+                 max_share: float = 0.45) -> List[Tuple[str, int]]:
     """統計一批文字中的熱門關鍵詞（中英文混合）。
 
     ``exclude``：要排除的詞（通常放檢索關鍵字本身，避免洗版）。
+    ``max_share``：文件數 ≥ 20 時，出現在超過此比例文件中的詞
+    視為背景詞彙（樣板句、領域通用語）不列入——「熱門」關鍵詞
+    應該是集中於部分案件的特徵詞，而不是每篇都有的詞。
     """
+    texts = list(texts)
     excl = {e.lower() for e in exclude}
     zh_counts: Counter = Counter()
     en_counts: Counter = Counter()
     for text in texts:
         zh_counts.update(set(chinese_ngrams(text)))   # 每篇文件計一次
         en_counts.update(set(english_tokens(text)))
+    if len(texts) >= 20:
+        cap = len(texts) * max_share
+        zh_counts = Counter({t: c for t, c in zh_counts.items() if c <= cap})
+        en_counts = Counter({t: c for t, c in en_counts.items() if c <= cap})
 
     zh_top = _collapse_substrings(
         Counter({t: c for t, c in zh_counts.items()

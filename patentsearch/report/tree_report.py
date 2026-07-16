@@ -15,15 +15,8 @@ from typing import Optional
 
 from patentsearch.analysis.tree import TreeNode
 
-_CSS = """
-:root { --ink:#1f2937; --muted:#6b7280; --line:#e5e7eb; --bg:#f3f4f6;
-        --card:#ffffff; --accent:#2563eb; --bar:#93c5fd; }
-* { box-sizing:border-box; }
-body { margin:0; background:var(--bg); color:var(--ink);
-  font-family:'Noto Sans TC','Microsoft JhengHei','PingFang TC','Segoe UI',sans-serif; }
-.wrap { max-width:960px; margin:0 auto; padding:24px 16px 64px; }
-h1 { font-size:24px; margin:0 0 4px; }
-.meta { color:var(--muted); font-size:14px; margin-bottom:16px; }
+# 節點本身的樣式（獨立報告與 Web 平台共用）
+NODE_CSS = """
 .howto { background:var(--card); border:1px solid var(--line); border-radius:10px;
   padding:14px 18px; font-size:13px; color:var(--muted); margin-bottom:18px; }
 .howto b { color:var(--ink); }
@@ -51,14 +44,39 @@ table.key th, table.key td { border-bottom:1px solid var(--line);
   padding:5px 8px; text-align:left; vertical-align:top; }
 table.key th { background:#f9fafb; font-weight:600; white-space:nowrap; }
 .score { color:var(--accent); font-weight:600; white-space:nowrap; }
+"""
+
+# 獨立報告頁的外框樣式
+_CSS = """
+:root { --ink:#1f2937; --muted:#6b7280; --line:#e5e7eb; --bg:#f3f4f6;
+        --card:#ffffff; --accent:#2563eb; --bar:#93c5fd; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink);
+  font-family:'Noto Sans TC','Microsoft JhengHei','PingFang TC','Segoe UI',sans-serif; }
+.wrap { max-width:960px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:24px; margin:0 0 4px; }
+.meta { color:var(--muted); font-size:14px; margin-bottom:16px; }
 a { color:var(--accent); text-decoration:none; }
 a:hover { text-decoration:underline; }
 footer { color:var(--muted); font-size:12px; text-align:center; margin-top:32px; }
-"""
+""" + NODE_CSS
 
 
 def _e(s) -> str:
     return html.escape(str(s if s is not None else ""))
+
+
+def render_tree_body(root: TreeNode, open_depth: int = 1) -> str:
+    """技術樹主體（使用說明 + 折疊節點），供獨立報告與 Web 平台共用。"""
+    return (
+        "<div class='howto'><b>怎麼用：</b>由上往下逐層點開節點，每往下一層"
+        "條件就更限縮（IPC 大類 → 類 → 次類 → 主目 → 關鍵詞），"
+        "節點內的「代表專利」依重要度排序——"
+        "<b>評分 = 關鍵詞命中（標題 ×3／摘要 ×1）＋ 已公告 +2 ＋ "
+        "新近度 0~3 ＋ IPC 廣度 ≤3</b>。"
+        "一路展開到葉節點，就是這條技術路徑上最關鍵的少數案件。</div>"
+        + _render_node(root, open_depth=open_depth)
+    )
 
 
 def render_tree_html(topic: str, root: TreeNode,
@@ -75,13 +93,7 @@ def render_tree_html(topic: str, root: TreeNode,
         f"<h1>技術樹：{_e(topic)}</h1>",
         f"<div class='meta'>產生時間 {now:%Y-%m-%d %H:%M}｜"
         f"共 {root.count} 件{back}</div>",
-        "<div class='howto'><b>怎麼用：</b>由上往下逐層點開節點，每往下一層"
-        "條件就更限縮（IPC 大類 → 類 → 次類 → 主目 → 關鍵詞），"
-        "節點內的「代表專利」依重要度排序——"
-        "<b>評分 = 關鍵詞命中（標題 ×3／摘要 ×1）＋ 已公告 +2 ＋ "
-        "新近度 0~3 ＋ IPC 廣度 ≤3</b>。"
-        "一路展開到葉節點，就是這條技術路徑上最關鍵的少數案件。</div>",
-        _render_node(root, open_depth=1),
+        render_tree_body(root),
         "<footer>由 patentsearch 自動產生｜分類依各案第一個 IPC（主分類）"
         "歸類，「其他」為件數過少的合併群</footer>",
         "</div></body></html>",

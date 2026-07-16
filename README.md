@@ -1,20 +1,29 @@
-# PatentSearch — 定期專利檢索與分析輔助工具
+# PatentSearch — 定期專利檢索與分析平台
 
-一個可排程的專利檢索助手：定期到各專利檢索系統（TIPO **GPSS**、USPTO
-**PatentsView**…）以你設定的關鍵字撈取相關專利，去重存入本地資料庫，
-並自動產出 **IPTECH 式**的分析報告——專利佈局矩陣、技術熱點、申請趨勢、
-競爭者排名、新興技術偵測、關鍵詞統計，全部彙整成單一 HTML 檔。
+一個可排程的專利檢索與情報平台：定期到各專利檢索系統（TIPO **GPSS**、
+USPTO **PatentsView**…）以你設定的關鍵字撈取相關專利，去重存入本地資料庫，
+並提供 **IPTECH 式**分析——專利佈局矩陣、技術熱點、申請趨勢、競爭者排名、
+新興技術偵測、技術樹逐層限縮索引。
 
-![報告範例](docs/report_sample.png)
+提供兩種使用方式：**MVC 架構的 Web 平台**（`patentsearch serve` 一鍵啟動，
+瀏覽器操作全部功能），以及 **CLI**（適合 cron 自動化與產出單檔報告）。
+
+![Web 平台儀表板](docs/web_dashboard.png)
+![Web 平台主題分析](docs/web_topic.png)
 
 ## 功能特色
 
+- **Web 平台（MVC）**：儀表板、主題管理（新增／刪除／立即檢索）、
+  互動式分析圖表、技術樹、專利清單篩選與分頁、CSV 下載、
+  背景檢索與自動更新——`patentsearch serve` 一行啟動
 - **多來源檢索**：內建三種來源，採轉接器（adapter）架構，容易再擴充
   - `gpss`：經濟部智慧財產局 GPSS 全球專利檢索系統（開放 API）
   - `patentsview`：USPTO PatentsView Search API（美國專利）
   - `localjson`：本地 JSON 檔（示範資料／匯入其他系統的匯出檔）
-- **主題（topic）管理**：每組關鍵字一個主題，各自獨立累積資料與分析
-- **定期檢索**：內建排程器（每日／每週／每 N 小時），也可搭配 crontab
+- **主題（topic）管理**：每組關鍵字一個主題，各自獨立累積資料與分析；
+  可在 config.yaml 設定，也可直接在 Web 介面新增
+- **定期檢索**：內建排程器（每日／每週／每 N 小時），可搭配 crontab，
+  或 `serve --with-scheduler` 讓 Web 服務同時肩負排程
 - **去重與新案偵測**：SQLite 儲存，每次執行自動比對出「本次新增」案件
 - **IPTECH 式分析**（詳見下方〈分析功能〉）
 - **技術樹（決策樹式逐層限縮）**：由粗到細一路點開節點，
@@ -22,22 +31,38 @@
 - **單檔 HTML 報告**：內嵌 SVG 圖表，離線可開、可直接列印或轉寄
 - **CSV 匯出**：Excel 直接開啟（UTF-8 BOM）
 - **完成通知**：Email（SMTP）或 Webhook（Slack / Teams 相容）
-- **零重量級相依**：只需要 `requests` 與 `PyYAML`，不需資料庫伺服器
+- **零重量級相依**：只需要 `requests` 與 `PyYAML`；Web 平台使用
+  標準函式庫 WSGI，不需安裝任何 Web 框架與資料庫伺服器
 
-## 快速開始
+## 快速開始（Web 平台）
 
 ```bash
 # 1. 安裝（Python 3.9+）
-pip install -e .          # 或：pip install requests PyYAML 後直接 python -m patentsearch
+pip install -e .
 
-# 2. 產生設定檔
+# 2. 產生設定檔（先把 localjson 的 enabled 改 true 即可用示範資料體驗）
 patentsearch init
 
-# 3.（可選）先用內附的示範資料體驗完整流程，不需要任何 API 金鑰：
-#    把 config.yaml 中 localjson 的 enabled 改為 true，然後執行
-patentsearch run
+# 3. 啟動 Web 平台
+patentsearch serve                      # http://localhost:8000/
+patentsearch serve --with-scheduler     # 同時啟動背景定期檢索
+patentsearch serve --host 0.0.0.0 --port 8080   # 區網分享
+```
 
-# 4. 打開 reports/latest_太陽能電池.html 查看分析報告
+打開瀏覽器即可：新增主題 → 按「立即檢索」→ 完成後自動更新頁面，
+點主題卡的「分析」「技術樹」「專利清單」瀏覽各項功能。
+
+> Web 平台未內建帳號驗證，屬個人／團隊內網工具；
+> 若要對外開放請置於反向代理（nginx 等）之後並自行加上驗證。
+
+## 快速開始（CLI）
+
+CLI 適合 cron 自動化與產出可轉寄的單檔報告，與 Web 平台共用同一個資料庫。
+
+```bash
+patentsearch init          # 產生設定檔（若尚未產生）
+patentsearch run           # 檢索 → 入庫 → 分析 → 報告
+# 打開 reports/latest_太陽能電池.html 查看單檔分析報告
 ```
 
 執行結果類似：
@@ -134,6 +159,7 @@ Windows 可用「工作排程器」建立同樣的 `python -m patentsearch run` 
 
 | 指令 | 說明 |
 |---|---|
+| `patentsearch serve` | 啟動 Web 平台（`--host` `--port` `--with-scheduler`） |
 | `patentsearch init` | 產生 `config.yaml` 設定範本 |
 | `patentsearch run` | 執行所有主題：檢索 → 入庫去重 → 分析 → 報告 |
 | `patentsearch run -t 太陽能電池` | 只執行單一主題 |
@@ -212,25 +238,43 @@ notify:
 
 之後所有主題、排程、分析、報告功能自動適用新來源。
 
-## 專案結構
+## 專案結構（MVC）
 
 ```
 patentsearch/
-├── cli.py                  # 命令列介面與主流程
+├── cli.py                  # 命令列介面（serve/run/watch/analyze/tree/…）
+├── service.py              # 服務層：檢索→入庫→分析→報告的核心流程（CLI 與 Web 共用）
 ├── config.py               # YAML 設定載入／範本
+│
+│  ── Model ──
 ├── models.py               # Patent 標準資料模型與欄位正規化
-├── storage.py              # SQLite 儲存、去重、檢索歷史
-├── scheduler.py            # 輕量排程器（watch 模式）
-├── notify.py               # Email / Webhook 通知
+├── storage.py              # SQLite 儲存、去重、主題、查詢篩選、檢索歷史
 ├── sources/                # 檢索來源轉接器（GPSS、PatentsView、localjson）
 ├── analysis/               # 趨勢、佈局矩陣、熱點、新興技術、關鍵詞、技術樹
-└── report/                 # SVG 圖表、HTML 報告、技術樹頁面、CSV 匯出
+│
+│  ── View / 報告 ──
+├── report/                 # SVG 圖表、單檔 HTML 報告、技術樹頁面、CSV
+│
+│  ── Web 平台（MVC） ──
+├── web/
+│   ├── app.py              # WSGI 應用組裝與開發伺服器（標準函式庫）
+│   ├── router.py           # 路由器（/topics/{name}/… → controller）
+│   ├── http.py             # Request / Response 抽象
+│   ├── jobs.py             # 背景檢索工作管理（Web 觸發的「立即檢索」）
+│   ├── controllers/        # Controller：解析請求 → 呼叫 Service → 選 View
+│   └── views/              # View：純函式（資料 → HTML），含設計系統 CSS
+│
+├── scheduler.py            # 輕量排程器（watch / serve --with-scheduler）
+└── notify.py               # Email / Webhook 通知
 ```
+
+`WebApp` 是標準 WSGI 應用，開發時用內建伺服器即可；
+正式部署可直接掛上 gunicorn / uWSGI（`patentsearch.web.app:WebApp`）。
 
 ## 測試
 
 ```bash
-python3 -m unittest discover -s tests -v    # 61 個測試，涵蓋端到端流程
+python3 -m unittest discover -s tests -v    # 72 個測試，涵蓋 CLI 與 Web 端到端流程
 ```
 
 ## 限制與免責

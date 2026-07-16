@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "patentsearch"
-version = "0.1.0"
-description = "定期專利檢索與分析輔助工具：多來源檢索（GPSS、PatentsView）、專利佈局、技術熱點分析與 HTML 報告"
+version = "0.2.0"
+description = "定期專利檢索與分析平台：多來源檢索（GPSS、PatentsView）、專利佈局、技術熱點、技術樹分析，MVC Web 平台與 CLI"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }

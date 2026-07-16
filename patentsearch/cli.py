@@ -23,118 +23,17 @@ from patentsearch.analysis import analyze_topic
 from patentsearch.analysis.tree import build_tree, format_tree_text
 from patentsearch.config import (ConfigError, load_config, topic_sources,
                                  write_template)
-from patentsearch.models import Patent
 from patentsearch.notify import notify_all
-from patentsearch.report import export_csv, write_report, write_tree_report
+from patentsearch.report import export_csv, write_report
 from patentsearch.scheduler import run_forever
+from patentsearch.service import (find_topic, run_all, safe_name as _safe,
+                                  write_tree as _write_tree)
 from patentsearch.sources import SOURCE_REGISTRY, SourceError, create_source
 from patentsearch.storage import Store
 
 
 def log(msg: str) -> None:
     print(msg, flush=True)
-
-
-# ---------------------------------------------------------------- 核心流程
-
-def run_topic(cfg: dict, store: Store, topic: dict,
-              make_report: bool = True) -> dict:
-    """檢索單一主題：抓取 → 去重入庫 → 分析 → 產出報告。"""
-    name = topic["name"]
-    keywords: List[str] = list(topic.get("keywords") or [])
-    sources = topic_sources(cfg, topic)
-    errors: List[str] = []
-    new_items: List[Patent] = []
-
-    if not sources:
-        errors.append("沒有可用來源：請在 config.yaml 將至少一個 source 設為 enabled，"
-                      "或在 topic 的 sources 指定。")
-
-    for src_name in sources:
-        try:
-            src = create_source(src_name, cfg["sources"].get(src_name) or {})
-            fetched = src.search(keywords)
-            fresh = store.upsert_patents(name, fetched)
-            new_items.extend(fresh)
-            store.record_run(name, src_name, src.describe_query(keywords),
-                             len(fetched), len(fresh), ok=True)
-            log(f"  [{src_name}] 取得 {len(fetched)} 件，新增 {len(fresh)} 件")
-        except SourceError as e:
-            errors.append(f"[{src_name}] {e}")
-            store.record_run(name, src_name, " OR ".join(keywords),
-                             0, 0, ok=False, message=str(e))
-            log(f"  [{src_name}] 失敗：{e}")
-
-    all_patents = store.patents_for_topic(name)
-    analysis = analyze_topic(
-        name, all_patents, new_patents=new_items, search_keywords=keywords,
-        recent_years=int(cfg["report"].get("recent_years", 3)),
-    )
-
-    report_path = ""
-    if make_report and all_patents:
-        out_dir = cfg["report"]["output_dir"]
-        tree_path = _write_tree(cfg, name, all_patents, keywords)
-        report_path = write_report(
-            analysis, out_dir, sources=sources,
-            max_table_rows=int(cfg["report"].get("max_table_rows", 300)),
-            tree_href=os.path.basename(tree_path),
-        )
-        csv_path = os.path.join(
-            out_dir, f"patents_{_safe(name)}.csv")
-        export_csv(all_patents, csv_path)
-        log(f"  報告　：{report_path}")
-        log(f"  技術樹：{tree_path}")
-        log(f"  CSV 　：{csv_path}")
-
-    return {
-        "topic": name,
-        "total": len(all_patents),
-        "new_count": len(new_items),
-        "report_path": report_path,
-        "errors": errors,
-    }
-
-
-def run_all(cfg: dict, only_topic: Optional[str] = None,
-            make_report: bool = True) -> List[dict]:
-    topics = cfg.get("topics") or []
-    if only_topic:
-        topics = [t for t in topics if t["name"] == only_topic]
-        if not topics:
-            raise ConfigError(f"設定檔中找不到主題：{only_topic}")
-    if not topics:
-        raise ConfigError("config.yaml 尚未設定任何 topics。")
-
-    results = []
-    with Store(cfg["storage"]["db_path"]) as store:
-        for t in topics:
-            log(f"▶ 主題「{t['name']}」（關鍵字：{', '.join(t['keywords'])}）")
-            results.append(run_topic(cfg, store, t, make_report=make_report))
-    return results
-
-
-def _safe(name: str) -> str:
-    import re
-    return re.sub(r"[^\w一-鿿-]+", "_", name).strip("_") or "topic"
-
-
-def _write_tree(cfg: dict, topic_name: str, patents: List[Patent],
-                keywords: List[str]) -> str:
-    """建立技術樹並輸出 HTML，回傳檔案路徑。"""
-    tcfg = cfg.get("tree") or {}
-    root = build_tree(
-        patents, search_keywords=keywords,
-        max_depth=int(tcfg.get("max_depth", 5)),
-        min_count=int(tcfg.get("min_count", 2)),
-        leaf_size=int(tcfg.get("leaf_size", 8)),
-        top_children=int(tcfg.get("top_children", 8)),
-        key_patents_per_node=int(tcfg.get("key_patents_per_node", 5)),
-    )
-    return write_tree_report(
-        topic_name, root, cfg["report"]["output_dir"],
-        back_href=f"latest_{_safe(topic_name)}.html",
-    )
 
 
 # ---------------------------------------------------------------- 子指令
@@ -153,7 +52,8 @@ def cmd_init(args) -> int:
 
 def cmd_run(args) -> int:
     cfg = load_config(args.config)
-    results = run_all(cfg, only_topic=args.topic, make_report=not args.no_report)
+    results = run_all(cfg, only_topic=args.topic,
+                      make_report=not args.no_report, log=log)
     notify_all(cfg.get("notify"), results, log=log)
     _print_summary(results)
     return 0 if all(not r["errors"] for r in results) else 2
@@ -165,7 +65,7 @@ def cmd_watch(args) -> int:
     def job() -> None:
         # 每次執行都重讀設定，改 config 不用重啟 watch
         current = load_config(args.config)
-        results = run_all(current)
+        results = run_all(current, log=log)
         notify_all(current.get("notify"), results, log=log)
         _print_summary(results)
 
@@ -176,14 +76,27 @@ def cmd_watch(args) -> int:
     return 0
 
 
+def cmd_serve(args) -> int:
+    """啟動 Web 平台（MVC）。"""
+    from patentsearch.web.app import serve  # 延遲載入，避免循環相依
+    cfg = load_config(args.config)
+    try:
+        serve(args.config, cfg, host=args.host, port=args.port,
+              with_scheduler=args.with_scheduler, log=log)
+    except KeyboardInterrupt:
+        log("\n已停止 Web 服務。")
+    return 0
+
+
 def cmd_analyze(args) -> int:
     cfg = load_config(args.config)
-    topics = cfg.get("topics") or []
-    if args.topic:
-        topics = [t for t in topics if t["name"] == args.topic]
-        if not topics:
-            raise ConfigError(f"設定檔中找不到主題：{args.topic}")
+    from patentsearch.service import merged_topics
     with Store(cfg["storage"]["db_path"]) as store:
+        topics = merged_topics(cfg, store)
+        if args.topic:
+            topics = [t for t in topics if t["name"] == args.topic]
+            if not topics:
+                raise ConfigError(f"找不到主題：{args.topic}")
         for t in topics:
             patents = store.patents_for_topic(t["name"])
             if not patents:
@@ -209,11 +122,10 @@ def cmd_analyze(args) -> int:
 def cmd_tree(args) -> int:
     """建立／顯示技術樹（決策樹式逐層限縮索引）。"""
     cfg = load_config(args.config)
-    topic_cfg = next((t for t in (cfg.get("topics") or [])
-                      if t["name"] == args.topic), None)
-    keywords = list(topic_cfg.get("keywords") or []) if topic_cfg else []
     with Store(cfg["storage"]["db_path"]) as store:
+        topic_cfg = find_topic(cfg, store, args.topic)
         patents = store.patents_for_topic(args.topic)
+    keywords = list(topic_cfg.get("keywords") or []) if topic_cfg else []
     if not patents:
         log(f"主題「{args.topic}」資料庫中沒有資料，請先執行 run。")
         return 1
@@ -344,6 +256,15 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("watch", help="常駐定期執行（依 schedule 設定）")
     add_config(p)
     p.set_defaults(func=cmd_watch)
+
+    p = sub.add_parser("serve", help="啟動 Web 平台（瀏覽器操作全部功能）")
+    add_config(p)
+    p.add_argument("--host", default="127.0.0.1",
+                   help="綁定位址（預設 127.0.0.1；區網分享用 0.0.0.0）")
+    p.add_argument("--port", type=int, default=8000, help="埠號（預設 8000）")
+    p.add_argument("--with-scheduler", action="store_true",
+                   help="同時在背景啟動定期檢索排程（等同 watch）")
+    p.set_defaults(func=cmd_serve)
 
     p = sub.add_parser("analyze", help="以資料庫既有資料重建分析報告")
     add_config(p)

@@ -207,17 +207,25 @@ def write_report(a: TopicAnalysis, output_dir: str, sources: Sequence[str] = (),
     return path
 
 
+def patents_csv_text(patents: Sequence[Patent]) -> str:
+    """把專利清單轉成 CSV 內容字串（Web 下載與檔案匯出共用）。"""
+    import io
+    buf = io.StringIO()
+    w = csv.writer(buf)
+    w.writerow(["號碼", "名稱", "摘要", "申請人", "發明人", "IPC",
+                "申請日", "公開/公告日", "國別", "種類", "來源", "連結"])
+    for p in patents:
+        w.writerow([
+            p.doc_id, p.title, p.abstract, "; ".join(p.applicants),
+            "; ".join(p.inventors), "; ".join(p.ipc),
+            p.app_date, p.pub_date, p.country, p.kind, p.source, p.url,
+        ])
+    return buf.getvalue()
+
+
 def export_csv(patents: Sequence[Patent], path: str) -> str:
     """匯出專利清單為 CSV（Excel 可直接開啟，使用 UTF-8 BOM）。"""
     os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
     with open(path, "w", encoding="utf-8-sig", newline="") as f:
-        w = csv.writer(f)
-        w.writerow(["號碼", "名稱", "摘要", "申請人", "發明人", "IPC",
-                    "申請日", "公開/公告日", "國別", "種類", "來源", "連結"])
-        for p in patents:
-            w.writerow([
-                p.doc_id, p.title, p.abstract, "; ".join(p.applicants),
-                "; ".join(p.inventors), "; ".join(p.ipc),
-                p.app_date, p.pub_date, p.country, p.kind, p.source, p.url,
-            ])
+        f.write(patents_csv_text(patents))
     return path
